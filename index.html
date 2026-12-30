@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<!-- Personal page of Esranur Aydoğdu, published at https://moonwsb.github.io
+     The whole page is in this file. preview.jpg is the picture shown when the link is shared. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esranur Aydoğdu</title>
+<meta name="description" content="Esranur Aydoğdu builds mobile apps with Flutter and FastAPI and tests software. Computer Engineering student at Harran University, looking for an Erasmus+ traineeship from early July 2027.">
+<meta name="theme-color" content="#a5dcc8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14433a" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://moonwsb.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moonwsb.github.io/">
+<meta property="og:title" content="Esranur Aydoğdu">
+<meta property="og:description" content="Mobile apps with Flutter and FastAPI, and software testing. Looking for an Erasmus+ traineeship from early July 2027.">
+<meta property="og:image" content="https://moonwsb.github.io/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a5dcc8'/%3E%3Cpath d='M6 12V6h6M20 6h6v6M26 20v6h-6M12 26H6v-6' fill='none' stroke='%23cf3219' stroke-width='3'/%3E%3Cpath d='M11 12h10M11 16h10M11 20h6' stroke='%2332102e' stroke-width='2.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Gabarito:wght@400..800&family=Paytone+One&display=swap">
+<style>
+:root{color-scheme:light dark;--side:max(5vw,16px);
+--bg:#fff;--ink:#32102e;--mut:#6a4a65;--rule:#e7dce5;
+--wall:#a5dcc8;--grout:#93cfb9;--trim:#7cc1a9;--cast:#79bda5;--sun:#ffffff3d;--tile:#d4efe5;
+--peach:#ffcfa3;--peach-cast:#eeb07a;--plum:#32102e;--work:#32102e;
+--red:#cf3219;--on-red:#fff;--gold:#f7ba30;
+--head:"Paytone One","Segoe UI Black","Arial Black",system-ui,sans-serif;--name:"Paytone One",Gabarito,"Trebuchet MS",system-ui,sans-serif;--text:Gabarito,"Trebuchet MS",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{
+--bg:#1b0f1a;--ink:#f7ebf3;--mut:#cdb8c8;--rule:#452c42;
+--wall:#14433a;--grout:#1b5247;--trim:#22665a;--cast:#0c2f28;--sun:#ffffff0a;--tile:#1b4a41;
+--peach:#5a3420;--peach-cast:#3e2213;--plum:#0f060e;--work:#2c1229;
+--red:#ff8d75;--on-red:#2b0d14}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+.hero,.band,.end{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--text);font-synthesis:none;overflow-x:hidden;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+h1,h2{font-family:var(--head);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,5.5vw,74px)}
+h2{font-size:clamp(34px,3.6vw,46px)}
+h3{font-size:clamp(21px,1.9vw,25px);font-weight:750;line-height:1.15;margin:0}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:calc(1240px + 2*var(--side));margin-inline:auto;padding-inline:var(--side);width:100%}
+.band{padding-block:clamp(44px,5.5vw,80px)}
+.meta{color:var(--mut);margin-top:6px}
+.links{display:flex;flex-wrap:wrap;gap:0 22px;font-weight:600;margin-top:6px}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{font:600 16px/1 var(--text);display:inline-flex;align-items:center;min-height:46px;padding:0 17px;border:2px solid currentColor;border-radius:10px;background:none;color:inherit;text-decoration:none;cursor:pointer}
+.btn:hover{color:inherit;background:color-mix(in srgb,currentColor 10%,transparent)}
+.btn.main{background:var(--red);border-color:var(--red);color:var(--on-red)}
+.btn.main:hover{background:color-mix(in srgb,var(--red) 86%,#000);color:var(--on-red)}
+.skip{position:absolute;left:16px;top:-90px;z-index:9;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px}
+.skip:focus{top:12px;color:var(--bg)}
+.fp{font-family:var(--name);font-weight:800;text-anchor:middle}
+.fa{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:800;text-anchor:middle}
+svg{display:block}
+.nb{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* First screen: a grocery shelf and a phone that reads the labels */
+.hero{background:linear-gradient(112deg,transparent 41%,var(--sun) 41% 50%,transparent 50% 52%,var(--sun) 52% 61%,transparent 61%),var(--wall)}
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(16px,2vw,26px);padding-top:8px;font-weight:600}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{color:inherit;text-decoration:underline;text-decoration-color:var(--red)}
+.lede{font-size:clamp(18px,1.6vw,21px);line-height:1.45;max-width:33em;margin-top:16px;text-wrap:balance}
+.ask{max-width:36em;margin-top:12px;font-weight:600;text-wrap:balance}
+.shelf{position:relative;isolation:isolate;margin-top:clamp(30px,3vw,44px);container-type:inline-size}
+.shelf::before{content:"";position:absolute;z-index:-2;inset:-22px calc(50% - 50vw) 0;border-top:9px solid var(--trim);background:repeating-linear-gradient(90deg,var(--grout) 0 2px,transparent 2px 46px),repeating-linear-gradient(0deg,var(--grout) 0 2px,transparent 2px 46px)}
+.row{--u:.18cqw;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;padding-top:18px}
+.row::before{content:"";position:absolute;z-index:-1;inset:auto -100vw 0;height:58px;background:linear-gradient(#0002,#0000 6px),var(--plum)}
+.pack{display:flex;flex-direction:column;align-items:center;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.pack span{position:relative;display:block;margin-bottom:-1px}
+.pack svg{width:calc(var(--w) * var(--u));height:auto;filter:drop-shadow(8px 0 0 var(--cast));transition:transform .16s}
+.pack:hover svg{transform:translateY(-5px)}
+.pack b{display:flex;align-items:center;height:58px}
+.pack i{font:600 13.5px/1.1 var(--text);background:#fff;color:#32102e;padding:7px;border-radius:3px;box-shadow:0 2px 0 #0004;white-space:nowrap}
+.pack[aria-pressed=true] i{background:var(--gold)}
+.cor{--c:linear-gradient(#cf3219 0 0);background:var(--c) 0 0/20px 4px,var(--c) 0 0/4px 20px,var(--c) 100% 0/20px 4px,var(--c) 100% 0/4px 20px,var(--c) 0 100%/20px 4px,var(--c) 0 100%/4px 20px,var(--c) 100% 100%/20px 4px,var(--c) 100% 100%/4px 20px;background-repeat:no-repeat}
+.pack .cor{display:none;position:absolute;inset:-12px;margin:0;pointer-events:none}
+.pack[aria-pressed=true] .cor{display:block}
+.pack:focus-visible{outline-offset:6px}
+
+.phone{color:#202521;background:#1d0b1b;border-radius:38px;padding:11px;box-shadow:0 0 0 2px #4b2a46 inset,13px 13px 0 #32102e2b}
+.scr{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:#f2efe8;height:100%}
+.bar{background:#315b52;color:#fff;font-weight:750;text-align:center;padding:14px 10px 12px}
+.photo{margin:12px 12px 0;padding:10px;border-radius:8px;background:#dcebe4;flex:1 0 auto;display:grid;align-items:center}
+.paper{background-color:#fff;padding:14px 15px;font-size:15px;line-height:1.42}
+.paper p+p{margin-top:7px}
+.paper .nm{font:800 19px/1.15 var(--name);color:#32102e}
+.paper .nm small{display:block;font:600 14px/1.3 var(--text);color:#5e6661}
+.per{border-top:1.5px solid #202521;padding-top:6px}
+mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;color:inherit;border-radius:3px;padding:1px 2px;margin:0 -2px;background:linear-gradient(var(--m) 0 0) 0 0/100% 100% no-repeat;animation:sweep .45s ease-out both}
+mark,.chip{--m:#ffc7b8}.s{--m:#ffdf7e}.f{--m:#b4e6d3}
+@keyframes sweep{from{background-size:0 100%}}
+.res{margin:10px 12px 0;padding:12px 14px;border-radius:8px;background:#fff;border:1px solid #d8d2c6;font-size:15px;line-height:1.35}
+.res .t{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0;font-size:17px;font-weight:750;color:#315b52}
+.res em{font:600 13px/1 var(--text);padding:6px 9px;border-radius:99px;background:#e7f3ee;color:#0b5d55;white-space:nowrap}
+.res em.r{background:#fde4e1;color:#a51d1d}.res em.o{background:#ffecc9;color:#834700}
+.res div+div{border-top:1px solid #d8d2c6;margin-top:10px;padding-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{background:var(--m);padding:3px 8px;border-radius:5px;font-size:14px}
+.modes{display:flex;gap:8px;padding:12px}
+.modes button{flex:1;min-height:44px;border:0;border-radius:7px;background:#fff;color:#303632;font:650 16px/1 var(--text);cursor:pointer}
+.modes button[aria-pressed=true]{background:#315b52;color:#fff}
+.modes button:focus-visible{outline-color:#32102e;outline-offset:1px}
+.cap{color:var(--mut);font-size:15px;line-height:1.5;padding-top:16px}
+.phone{max-width:430px;margin:26px auto 0}
+.photo{min-height:252px}.res{min-height:174px}
+@media (min-width:700px){
+ .stage{--ph:322px;--gap:clamp(24px,4vw,60px);display:grid;grid-template-columns:minmax(0,1fr) var(--ph);column-gap:var(--gap)}
+ .intro{grid-area:1/1/2/3}
+ .shelf{grid-area:2/1;align-self:end}
+ .phone{grid-area:2/2;z-index:2;width:100%;height:624px;margin:6px 0 -314px}
+ .cap{min-height:calc(286px - (100vw - 768px)*.56);padding-right:calc(322px + clamp(24px,4vw,60px))}
+}
+@media (min-width:1240px){
+ .intro{grid-area:1/1;padding-top:clamp(10px,1.6vw,24px)}
+ .shelf{display:flex;gap:14px}
+ .row{--u:.1005cqw;display:flex;align-items:flex-end;justify-content:space-between;padding-top:0}
+ .row:first-child{flex:462}.row:last-child{flex:418}
+ .phone{grid-area:1/2/3/3;height:624px;align-self:end;margin:0 0 -62px}
+ .cap{min-height:0}
+}
+@media (max-width:1239px){
+ .row::before{height:50px}.pack b{height:50px;max-width:100%}.pack i{font-size:13px;padding:5px 4px;white-space:normal;text-align:center}
+}
+
+/* Projects */
+.lead{display:grid;gap:12px clamp(30px,5vw,80px);margin-top:26px}
+@media (min-width:860px){.lead{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.lead h3{font-size:clamp(26px,2.6vw,34px)}
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:26px 22px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps svg{width:100%;height:auto;background:var(--tile);border-radius:10px}
+.steps li{position:relative;container-type:inline-size}
+.steps li+li::before{content:"";position:absolute;z-index:1;left:-20px;top:calc(100cqw/3 - 14px);border:14px solid transparent;border-left:19px solid var(--red);border-right:0}
+.steps h4{font-size:19px;font-weight:750;margin:14px 0 4px}
+@media (max-width:979px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li:nth-child(3)::before{display:none}}
+@media (max-width:560px){.steps li+li::before{display:none}.steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:0 16px;align-items:start}.steps svg{grid-row:1/3}.steps h4{margin:0 0 2px}}
+.trio{display:grid;gap:0 clamp(24px,3.4vw,52px);margin-top:clamp(44px,5vw,70px)}
+.trio figure{position:relative;isolation:isolate;margin:0;padding-top:34px;display:flex;justify-content:center;align-items:flex-end;min-height:226px;border-bottom:16px solid var(--plum)}
+.trio figure svg{height:auto;max-width:74%;filter:drop-shadow(9px 0 0 var(--peach-cast))}
+.trio .txt{padding:20px 0 0}
+.trio .txt p:not(.meta,.links){margin-top:10px}
+@media (min-width:860px){
+ .trio{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto}
+ .trio article{display:grid;grid-row:1/3;grid-template-rows:subgrid}
+ .trio::before{content:"";grid-area:1/1/2/-1;margin-inline:calc(50% - 50vw);background:var(--peach);border-bottom:16px solid var(--plum)}
+ .trio article:nth-child(1){grid-column:1}.trio article:nth-child(2){grid-column:2}.trio article:nth-child(3){grid-column:3}
+}
+@media (max-width:859px){.trio figure{background:var(--peach);margin-inline:calc(50% - 50vw);min-height:200px}.trio figure svg{max-width:210px}.trio article+article{margin-top:34px}}
+
+/* Experience */
+.work{background:var(--work);color:#f7ebf3;--red:#ff8d75;--mut:#d3bccd;--ink:#f7ebf3}
+.work .role{margin-top:22px}
+.tests{display:grid;gap:30px clamp(34px,5vw,80px);margin-top:30px;align-items:start}
+@media (min-width:860px){.tests{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.num{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 20px}
+.num strong{font:800 clamp(76px,9vw,124px)/.86 var(--head);color:var(--gold)}
+.num p{flex:1 1 250px;padding-bottom:4px}
+.ticks{--n:40;aspect-ratio:40/15;margin-top:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.6l3 3.2 6-7.4' fill='none' stroke='%23a5dcc8' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 0 0/calc(100%/var(--n)) auto}
+@media (max-width:560px){.ticks{--n:25;aspect-ratio:25/24}}
+.did{list-style:none;margin:0;padding:0}
+.did li{padding:16px 0;border-top:1px solid #63405e}
+.did li:last-child{padding-bottom:0}
+@media (min-width:860px){.did li:first-child{border:0;padding-top:0}}
+
+/* Education and skills */
+.two{display:grid;gap:36px clamp(34px,5vw,80px);margin-top:26px}
+@media (min-width:860px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.two p:not(.meta){margin-top:12px}
+dl{margin:0;border-top:3px solid var(--ink)}
+dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:2px 20px;padding:11px 0;border-bottom:1px solid var(--rule)}
+dt{font-weight:700}dd{margin:0}
+@media (max-width:560px){dl div{grid-template-columns:minmax(0,1fr)}}
+.free{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px;max-width:430px}
+.free figure{margin:0}.free svg{width:100%;height:auto;background:var(--tile);border-radius:10px}
+.free figcaption{margin-top:6px;font-weight:600}
+
+/* Contact */
+.end{background:var(--wall)}
+.end .wrap{display:grid;gap:0 40px;align-items:end;padding-top:clamp(44px,5.5vw,80px)}
+.mail{font:800 clamp(21px,3.5vw,44px)/1.15 var(--name);margin-top:20px;overflow-wrap:anywhere}
+.mail a{text-decoration-thickness:3px;text-underline-offset:6px}
+.end .txt{padding-bottom:clamp(34px,4vw,56px)}
+.end .txt>p:not(.mail){max-width:36em;margin-top:14px}
+.last{display:flex;align-items:flex-end;justify-content:center;gap:16px}
+.last svg{filter:drop-shadow(8px 0 0 var(--cast));height:auto}
+@media (min-width:860px){.end .wrap{grid-template-columns:minmax(0,1fr) auto}}
+footer{background:var(--plum);color:#f7ebf3;font-size:15px}
+footer .wrap{padding-block:18px 22px}
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="hero">
+ <div class="wrap">
+  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <div class="stage">
+   <div class="intro">
+    <h1>Esranur Aydoğdu</h1>
+    <p class="lede">I build mobile apps in Flutter, with backends in FastAPI, and I test software. I’m a <span class="nb">fourth-year</span> Computer Engineering student at Harran University in Şanlıurfa, Türkiye.</p>
+    <p class="ask">I’m looking for an Erasmus+ traineeship from early July 2027, for up to three months, in software development, software testing or applied machine learning.</p>
+    <div class="acts">
+     <a class="btn main" href="mailto:esranuraydgd@gmail.com">esranuraydgd@gmail.com</a>
+     <button class="btn" type="button" data-copy="esranuraydgd@gmail.com">Copy email</button>
+     <a class="btn" href="https://github.com/moonwsb">GitHub</a>
+     <a class="btn" href="https://www.linkedin.com/in/esranur-aydogdu">LinkedIn</a>
+    </div>
+   </div>
+
+   <div class="shelf" role="group" aria-label="Products on the shelf">
+    <div class="row">
+     <button class="pack" type="button" data-p="corn" aria-pressed="true"><span><svg style="--w:122" viewBox="0 0 122 180" aria-hidden="true"><g id="corn">
+      <path fill="#ffdc8a" d="M0 16 22 4h100l-22 12z"/><path fill="#c58512" d="M100 16 122 4v164l-22 12z"/><path fill="#f7ba30" d="M0 16h100v164H0z"/><path fill="#fff" fill-opacity=".4" d="M0 16h5v164H0z"/>
+      <circle cx="51" cy="132" r="42" fill="#ffe9b3"/>
+      <text class="fp" x="51" y="49" font-size="26" fill="#cf3219">Mısır</text><text class="fp" x="51" y="74" font-size="22" fill="#cf3219">gevreği</text>
+      <g fill="#e07f14"><path id="flake" d="M22 112c3-6 12-7 15-1s-3 10-9 9-9-2-6-8z"/><path d="M60 98c5-5 13-3 14 3s-6 8-11 6-7-5-3-9z"/><path d="M40 96c4-4 12-3 12 2s-5 7-10 5-5-4-2-7z"/></g>
+      <path fill="#32102e" d="M12 130h78c0 25-17 40-39 40s-39-15-39-40z"/><ellipse cx="51" cy="130" rx="39" ry="9" fill="#fff"/>
+      <g fill="#f09a2a"><path d="M24 126c4-6 14-6 16 0s-6 8-11 7-8-2-5-7z"/><path d="M46 122c5-5 14-3 14 3s-7 7-12 5-6-4-2-8z"/><path d="M63 127c4-5 13-4 14 1s-6 7-10 6-7-3-4-7z"/></g>
+      <path fill="#fff" fill-opacity=".2" d="M19 142c2 11 9 19 18 23-9-8-12-14-13-22z"/></g></svg><span class="cor"></span></span><b><i>Corn flakes</i></b></button>
+
+     <button class="pack" type="button" data-p="wafer" aria-pressed="false"><span><svg style="--w:148" viewBox="0 0 148 114" aria-hidden="true">
+      <defs><pattern id="waf" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="skewX(-20)"><path fill="#e9b06a" d="M0 0h7v7H0z"/><path fill="none" stroke="#b9752f" stroke-width="1.5" d="M0 0h7M0 0v7"/></pattern>
+      <g id="gof"><path fill="#4d1d12" d="M0 2l4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 2h136l4-2-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4z"/><path fill="#7a3420" d="M14 0h112v37H14z"/><path fill="#cf3219" d="M14 26h112v11H14z"/><path fill="#fff" fill-opacity=".22" d="M14 0h112v5H14z"/><path fill="#9c5a24" d="M92 13h28l-5 15H87z"/><path fill="url(#waf)" d="M92 8h28l-5 15H87z"/><text class="fp" x="50" y="25" font-size="21" fill="#fff">Gofret</text></g></defs>
+      <g id="wafers"><use href="#gof" x="4" y="76"/><use href="#gof" y="38"/><use href="#gof" x="6"/></g></svg><span class="cor"></span></span><b><i>Cocoa wafer</i></b></button>
+
+     <button class="pack" type="button" data-p="bulgur" aria-pressed="false"><span><svg style="--w:118" viewBox="0 0 118 158" aria-hidden="true">
+      <defs><pattern id="gra" width="10" height="9" patternUnits="userSpaceOnUse"><path fill="#cf8b22" d="M0 0h10v9H0z"/><ellipse cx="3" cy="2.6" rx="2.8" ry="1.8" fill="#f6cb6f" transform="rotate(25 3 2.6)"/><ellipse cx="7.6" cy="6.6" rx="2.6" ry="1.7" fill="#eab04a" transform="rotate(-30 7.6 6.6)"/></pattern></defs>
+      <g id="bulgur"><path fill="#fff" d="M9 26C3 66 2 118 8 158h102c6-40 5-92-1-132z"/><path fill="#e6d9e3" d="M92 26c7 40 8 92 2 132h16c6-40 5-92-1-132z"/>
+      <path fill="#2c7a5c" d="M7 6h104v24H7z"/><path fill="#1f5c45" d="M93 6h18v24H93z"/><path fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 4" d="M10 18h98"/>
+      <text class="fa" x="57" y="66" font-size="25" fill="#cf3219">Bulgur</text>
+      <rect x="18" y="80" width="76" height="60" rx="30" fill="url(#gra)"/><path fill="none" stroke="#32102e" stroke-width="3" d="M48 80h16a30 30 0 0 1 0 60H48a30 30 0 0 1 0-60z"/></g></svg><span class="cor"></span></span><b><i>Bulgur</i></b></button>
+
+     <button class="pack" type="button" data-p="rice" aria-pressed="false"><span><svg style="--w:82" viewBox="0 0 82 172" aria-hidden="true">
+      <defs><pattern id="puf" width="12" height="14" patternUnits="userSpaceOnUse"><path fill="#fbf1d8" d="M0 0h12v14H0z"/><circle cx="3" cy="4" r="2.6" fill="#fffdf6"/><circle cx="9" cy="8" r="2.6" fill="#fffdf6"/><circle cx="4" cy="11" r="1.4" fill="#e7d3a4"/><path fill="#d8c08a" d="M0 12.6h12V14H0z"/></pattern></defs>
+      <g id="rice"><path fill="#d4e9f7" d="M29 10c3-10 21-10 24 0z"/><rect x="4" y="8" width="74" height="164" rx="8" fill="url(#puf)"/><path fill="#32102e" fill-opacity=".13" d="M64 8h6a8 8 0 0 1 8 8v148a8 8 0 0 1-8 8h-6z"/>
+      <path fill="#8cc0ec" d="M2 44h78v92H2z"/><path fill="#5f9bd0" d="M66 44h14v92H66z"/><path fill="#fff" fill-opacity=".4" d="M2 44h5v92H2z"/>
+      <text class="fp" x="40" y="72" font-size="19" fill="#32102e">Pirinç</text><text class="fp" x="40" y="93" font-size="16.5" fill="#32102e">patlağı</text>
+      <rect x="8" y="106" width="64" height="20" rx="10" fill="#32102e"/><text x="40" y="120.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Glutensiz</text></g></svg><span class="cor"></span></span><b><i>Rice cakes</i></b></button>
+    </div>
+
+    <div class="row">
+     <button class="pack" type="button" data-p="honey" aria-pressed="false"><span><svg style="--w:98" viewBox="0 0 98 128" aria-hidden="true"><g id="honey">
+      <path fill="#f6c45c" d="M19 20h60v12H19z"/><path fill="#eea01b" d="M19 30h60c12 5 17 14 17 25v56c0 10-6 17-15 17H17c-9 0-15-7-15-17V55c0-11 5-20 17-25z"/><path fill="#c9760b" d="M79 30c12 5 17 14 17 25v56c0 10-6 17-15 17H69c9 0 14-7 14-17V55c0-11-3-20-10-25z"/><path fill="#fff" fill-opacity=".5" d="M8 58c0-9 3-14 8-17-3 7-3 12-3 20v38c0 6-5 5-5 0z"/>
+      <rect x="13" width="72" height="22" rx="4" fill="#32102e"/><path stroke="#fff" stroke-opacity=".25" stroke-width="3" d="M22 3v16M32 3v16M42 3v16M52 3v16M62 3v16M72 3v16"/>
+      <path fill="#fff" d="M47 46l30 17v35l-30 17-30-17V63z"/><path fill="none" stroke="#eea01b" stroke-width="2.5" d="M47 52l25 14v29l-25 14-25-14V66z"/><text class="fp" x="47" y="90" font-size="27" fill="#32102e">Bal</text></g></svg><span class="cor"></span></span><b><i>Honey</i></b></button>
+
+     <button class="pack" type="button" data-p="paste" aria-pressed="false"><span><svg style="--w:106" viewBox="0 0 106 124" aria-hidden="true"><g id="paste">
+      <path fill="#cf3219" d="M2 10h102v102c0 7-23 12-51 12S2 119 2 112z"/><path fill="#9c2210" d="M84 10h20v102c0 4-8 7-20 9z"/><path fill="#fff" fill-opacity=".25" d="M2 10h7v106c-5-1-7-3-7-4z"/>
+      <circle cx="51" cy="50" r="31" fill="#ffe0c4"/><path fill="#ee4f31" d="M51 34c13-5 25 3 25 16S65 74 51 74 26 63 26 50s12-21 25-16z"/><path fill="#fff" fill-opacity=".45" d="M33 47c1-5 4-8 8-8-3 3-4 6-5 9-1 3-4 3-3-1z"/><path fill="#1f6b4c" d="M51 38c-5 5-10 4-14 1 5-1 8-3 9-5-3-2-4-4-4-6 5 0 7 2 8 4 0-4 0-7 3-10l3 2c-3 3-3 5-3 8 2-2 5-4 9-3-1 3-3 5-5 6 2 2 5 3 9 3-5 4-10 4-15 0z"/>
+      <path fill="#fff" d="M2 82c18 7 84 7 102 0v24c-18 8-84 8-102 0z"/><path fill="#e4d3da" d="M84 86c8-1 15-2 20-4v24c-5 2-12 4-20 5z"/><text class="fp" x="50" y="105" font-size="21" fill="#cf3219">Salça</text>
+      <ellipse cx="53" cy="10" rx="51" ry="9" fill="#e3e8ea"/><ellipse cx="53" cy="10" rx="44" ry="6" fill="#b4bfc4"/><path fill="none" stroke="#e3e8ea" stroke-width="5" d="M4 112c2 5 22 9 49 9s47-4 49-9"/></g></svg><span class="cor"></span></span><b><i>Tomato paste</i></b></button>
+
+     <button class="pack" type="button" data-p="jam" aria-pressed="false"><span><svg style="--w:98" viewBox="0 0 98 120" aria-hidden="true">
+      <defs><pattern id="gin" width="10" height="10" patternUnits="userSpaceOnUse"><path fill="#fff" d="M0 0h10v10H0z"/><path fill="#cf3219" fill-opacity=".55" d="M0 0h5v10H0z"/><path fill="#cf3219" fill-opacity=".55" d="M0 0h10v5H0z"/></pattern></defs>
+      <g id="jam"><path fill="#8c1233" d="M14 34h70c9 6 12 14 12 23v47c0 10-6 16-15 16H17c-9 0-15-6-15-16V57c0-9 3-17 12-23z"/><path fill="#5f0a22" d="M84 34c9 6 12 14 12 23v47c0 10-6 16-15 16H70c9 0 14-6 14-16V57c0-9-2-17-8-23z"/><path fill="#fff" fill-opacity=".35" d="M7 60c0-8 2-12 6-15-1 5-1 10-1 16v32c0 6-5 5-5 0z"/>
+      <path fill="url(#gin)" d="M13 24C12 9 27 2 49 2s37 7 36 22l9 14c-8-4-13 3-21 0s-15 3-24 0-16 3-24 0-13 4-21 0z"/><path fill="#32102e" fill-opacity=".16" d="M70 5c10 4 16 10 15 19l9 14c-7-3-11 2-17 1 1-12-1-24-7-34z"/><path fill="#32102e" d="M13 22h72v5H13z"/>
+      <rect x="15" y="54" width="66" height="54" rx="6" fill="#fff"/><path fill="none" stroke="#1f6b4c" stroke-width="2.5" d="M39 76c2-9 7-13 14-15M57 78c1-8-1-13-4-17"/><circle cx="38" cy="80" r="7.5" fill="#cf1f3f"/><circle cx="57" cy="82" r="7.5" fill="#a81434"/><text class="fp" x="48" y="104" font-size="14" fill="#32102e">Vişne</text></g></svg><span class="cor"></span></span><b><i>Cherry jam</i></b></button>
+
+     <button class="pack" type="button" data-p="tea" aria-pressed="false"><span><svg style="--w:106" viewBox="0 0 106 160" aria-hidden="true"><g id="tea">
+      <path fill="#7f9df0" d="M0 26 18 14h88L88 26z"/><path fill="#1f3f9c" d="M88 26l18-12v134l-18 12z"/><path fill="#2f58cc" d="M0 26h88v134H0z"/><path fill="#fff" fill-opacity=".3" d="M0 26h5v134H0z"/>
+      <path fill="#d7a22a" d="M30 10v9c0 3 10 6 23 6s23-3 23-6v-9z"/><ellipse cx="53" cy="10" rx="23" ry="7" fill="#f7cb5c"/>
+      <text class="fa" x="44" y="62" font-size="29" fill="#fff">Çay</text>
+      <circle cx="44" cy="110" r="36" fill="#f3f7ff"/><ellipse cx="44" cy="136" rx="22" ry="4.5" fill="#cf3219"/>
+      <path fill="#fff" stroke="#32102e" stroke-width="2" d="M31 82c0 12 6 15 6 24s-5 12-5 28h24c0-16-5-19-5-28s6-12 6-24z"/><path fill="#b1331a" d="M33 91c2 6 6 9 6 15s-5 13-5 26h20c0-13-5-19-5-26s4-9 6-15z"/><path fill="#fff" fill-opacity=".5" d="M37 95c2 5 4 7 4 11s-3 9-4 17c-1-11 1-13 1-17s-2-6-1-11z"/></g></svg><span class="cor"></span></span><b><i>Tea</i></b></button>
+    </div>
+   </div>
+
+   <section class="phone" aria-label="Label reader">
+    <div class="scr">
+     <div class="bar">Food Analysis</div>
+     <div class="photo"><div class="paper cor" id="label">
+      <p class="nm"><span lang="tr">Mısır gevreği</span><small>Corn flakes</small></p>
+      <p lang="tr">İçindekiler: Mısır, <mark class="s">şeker</mark>, tuz, <mark>arpa malt</mark> özü.</p>
+      <p>Ingredients: Corn, <mark class="s">sugar</mark>, salt, <mark>barley malt</mark> extract.</p>
+      <p class="per">100 g: <span lang="tr">şekerler</span> / sugars 8 g</p>
+     </div></div>
+     <div class="res" id="result" aria-live="polite">
+      <div><p class="t">Gluten <em class="r">words found</em></p><p class="chips"><span class="chip">arpa malt</span><span class="chip">barley malt</span></p></div>
+      <div><p class="t">Sugar <em class="o">medium, 8 g</em></p><p class="chips"><span class="chip s">şeker</span><span class="chip s">sugar</span></p></div>
+     </div>
+     <div class="modes" role="group" aria-label="What to look for">
+      <button type="button" data-m="g" aria-pressed="false">Gluten</button><button type="button" data-m="s" aria-pressed="false">Sugar</button><button type="button" data-m="gs" aria-pressed="true">Both</button>
+     </div>
+    </div>
+   </section>
+  </div>
+ </div>
+</header>
+
+<main>
+<div class="wrap"><p class="cap">Pick a product, and the phone marks the gluten and sugar words on its label. This is a small web version of my Food Analysis app: the products are made up, and it runs only the app’s <a href="https://github.com/moonwsb/food_analysis_backend/blob/main/app.py">keyword rules</a>. The app itself also reads the text from a photo and asks two trained classifiers.</p></div>
+
+<section class="band" id="projects" aria-labelledby="h-pro">
+ <div class="wrap">
+  <h2 id="h-pro">Projects</h2>
+  <div class="lead">
+   <div>
+    <h3>Food Analysis</h3>
+    <p class="meta">Flutter, FastAPI, EasyOCR, scikit-learn, Llama. Course project, spring 2026, graded AA (the highest grade)</p>
+   </div>
+   <div>
+    <p>An app that helps people who avoid gluten or watch their sugar intake to read packaged food labels. It lists the words it found next to the photo, so the user can check them on the package.</p>
+    <p class="links"><a href="https://github.com/moonwsb/foodanalysis">App and notebook on GitHub</a><a href="https://github.com/moonwsb/food_analysis_backend">Server code</a></p>
+   </div>
+  </div>
+  <ol class="steps">
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#f7ba30" d="M18 36h62v84H18z"/><path fill="#c58512" d="M80 36l12-8v92H80z"/><path fill="#ffdc8a" d="M18 36l12-8h62l-12 8z"/><path fill="#ffe9b3" d="M26 82h46v26H26z"/><rect x="88" y="10" width="62" height="118" rx="11" fill="#32102e"/><rect x="94" y="18" width="50" height="84" rx="4" fill="#fff"/><path stroke="#32102e" stroke-width="4" d="M104 42h30M104 53h30M104 64h22M104 75h27"/><path fill="none" stroke="#cf3219" stroke-width="3.5" d="M99 33v-8h8M131 25h8v8M139 84v8h-8M107 92h-8v-8"/><circle cx="119" cy="112" r="6" fill="#fff"/></svg><h4>Photo</h4><p>The Flutter app takes a photo of the label or opens one from the gallery.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#fff" d="M10 14h160v106H10z"/><g fill="#32102e" font-size="23" font-weight="700"><text x="25" y="48">Buğday</text><text x="118" y="48">unu</text><text x="25" y="84">şeker</text><text x="96" y="84">sugar</text></g><path fill="none" stroke="#cf3219" stroke-width="2.5" d="M20 27h86v30H20zM113 27h48v30h-48zM20 63h64v30H20zM91 63h66v30H91z"/><path stroke="#d9c8d6" stroke-width="5" d="M21 108h138"/></svg><h4>Text</h4><p>A FastAPI server reads the Turkish and English text in the photo with EasyOCR.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#fff" d="M14 18h70v84H14z"/><path fill="#ffc7b8" d="M22 30h40v13H22z"/><path fill="#ffdf7e" d="M22 66h32v13H22z"/><path stroke="#32102e" stroke-width="4" d="M26 36.500h32M22 54h50M26 72.500h24M22 90h44"/><path fill="none" stroke="var(--ink)" stroke-width="3" d="M100 18v84h70"/><path fill="none" stroke="#cf3219" stroke-width="4.5" stroke-linecap="round" d="M104 96c26-1 26-6 32-34s10-34 30-35"/><path stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="5 5" d="M100 62h68"/><circle cx="136" cy="62" r="6" fill="#f7ba30" stroke="#32102e" stroke-width="3"/></svg><h4>Findings</h4><p>Keyword rules in both languages and two classifiers look for gluten and sugar. The classifiers use <span class="nb">TF-IDF</span> with logistic regression and were trained on English data.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#fff" d="M26 14h130a10 10 0 0 1 10 10v62a10 10 0 0 1-10 10H70l-22 20V96H26a10 10 0 0 1-10-10V24a10 10 0 0 1 10-10z"/><g fill="#32102e" font-size="21" font-weight="600"><text x="28" y="45">Dekstroz bir</text><text x="28" y="74">şekerdir.</text></g></svg><h4>Explanation</h4><p>Llama can put the finding into plain Turkish. I added this step in December 2026. It is optional and cannot change the result.</p></li>
+  </ol>
+
+  <div class="trio">
+   <article>
+    <figure><svg width="164" viewBox="0 0 164 138" aria-hidden="true"><path fill="none" stroke="#5d4037" stroke-width="9" d="M58 30V18a10 10 0 0 1 10-10h28a10 10 0 0 1 10 10v12"/><rect y="28" width="164" height="110" rx="15" fill="#9db8a0"/><path fill="#7a987e" d="M138 28h11a15 15 0 0 1 15 15v80a15 15 0 0 1-15 15h-11z"/><path fill="#fff" fill-opacity=".35" d="M8 44c0-6 3-9 8-9-2 3-3 6-3 11v64c0 6-5 6-5 0z"/><path fill="#5d4037" d="M26 28h13v110H26zM125 28h13v110h-13z"/><path fill="#f7ba30" d="M23 52h19v13H23zM122 52h19v13h-19z"/><path fill="#5d4037" d="M28 56h9v5h-9zM127 56h9v5h-9z"/><rect x="44" y="77" width="76" height="31" rx="5" fill="#fff"/><text class="fp" x="82" y="98" font-size="14.5" fill="#5d4037">TripPack</text><circle cx="66" cy="54" r="14" fill="#8cc0ec"/><path fill="#fff" d="M55 62l9-14 5 7 3-4 7 11z"/><path fill="#cf3219" d="M88 44h26l-5 8 5 8H88z"/></svg></figure>
+    <div class="txt"><h3>TripPack</h3><p class="meta">Flutter, Firebase. Fall 2025</p>
+    <p>My first mobile app: a travel journal that keeps trips, dates and notes together. It has sign-in, and the list of trips updates live from Cloud Firestore. I built the Android release and shared it with testers through Google Play Console.</p>
+    <p class="links"><a href="https://github.com/moonwsb/trippack">Code on GitHub</a></p></div>
+   </article>
+   <article>
+    <figure><svg width="176" viewBox="0 0 176 136" aria-hidden="true"><path fill="#f0c48c" d="M0 34 28 10h148l-28 24z"/><path fill="#b57a3c" d="M148 34l28-24v98l-28 28z"/><path fill="#dba05c" d="M0 34h148v102H0z"/><path fill="#fff" fill-opacity=".3" d="M0 34h6v102H0z"/><path fill="#f9e7c8" d="M62 34 90 10h24L86 34v30H62z"/><path fill="#ead0a4" d="M62 34h24v30H62z"/><g transform="rotate(-7 74 96)"><rect x="12" y="80" width="124" height="33" rx="5" fill="none" stroke="#a3200c" stroke-width="3.5"/><text class="fp" x="74" y="103.5" font-size="18.5" fill="#a3200c">Confidential</text></g></svg></figure>
+    <div class="txt"><h3>Healthcare prototype</h3><p class="meta">Flutter, FastAPI. Supervised by faculty, in development</p>
+    <p>A research project whose details are confidential. I develop the mobile app and its backend, and I design how image data is collected, prepared and annotated, along with the computer vision and machine learning parts.</p>
+    <p class="links"><a href="https://github.com/moonwsb/confidential-healthcare-research">Short overview</a></p></div>
+   </article>
+   <article>
+    <figure><svg width="210" viewBox="0 0 210 150" aria-hidden="true"><rect width="210" height="150" rx="6" fill="#32102e"/><path fill="#fff" d="M9 9h192v132H9z"/><g fill="none" stroke="#c9b7c6" stroke-width="5"><path d="M28 86 66 40l50 26 46-38 18 52M66 40l96-12M28 86l44 34 60 4 48-44M72 120l44-54"/></g><path fill="none" stroke="#cf3219" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" d="M28 86l44 34 44-54 64 14"/><g fill="#fff" stroke="#32102e" stroke-width="4"><circle cx="66" cy="40" r="8"/><circle cx="162" cy="28" r="8"/><circle cx="132" cy="124" r="8"/><circle cx="72" cy="120" r="8"/><circle cx="116" cy="66" r="8"/></g><g fill="#f7ba30" stroke="#32102e" stroke-width="4"><circle cx="28" cy="86" r="10"/><circle cx="180" cy="80" r="10"/></g><g font-size="13" font-weight="700" fill="#32102e" text-anchor="middle"><text x="38" y="58">4</text><text x="42" y="116">3</text><text x="94" y="48">5</text><text x="86" y="90">4</text><text x="104" y="135">6</text><text x="112" y="26">9</text><text x="134" y="46">4</text><text x="148" y="90">6</text><text x="166" y="113">5</text><text x="183" y="53">3</text></g></svg></figure>
+    <div class="txt"><h3>Urban transport routing</h3><p class="meta">C++. Algorithm analysis coursework, fall 2025</p>
+    <p>I contributed to a console program that finds routes in a city transport network with Dijkstra’s shortest-path algorithm.</p></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band work" id="experience" aria-labelledby="h-exp">
+ <div class="wrap">
+  <h2 id="h-exp">Experience</h2>
+  <div class="role"><h3>Test Engineering Intern, Orion Innovation</h3><p class="meta">July to September 2025</p></div>
+  <div class="tests">
+   <div>
+    <div class="num"><strong>600+</strong><p>manual tests on a mobile application: functional, interface and regression tests, with scenarios I wrote beyond the assigned ones.</p></div>
+    <div class="ticks" role="img" aria-label="600 check marks"></div>
+   </div>
+   <ul class="did">
+    <li>I wrote end-to-end tests in TypeScript with Cypress for a camera-management web application. They cover its cameras, alerts, speakers and admin pages: search, creating records, multi-step flows and the API responses behind them.</li>
+    <li>I contributed to automated monitoring of camera feeds, which takes screenshots at intervals and compares them.</li>
+    <li>I reported defects in Jira and maintained documentation in Confluence, in an Agile team.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="education" aria-labelledby="h-edu">
+ <div class="wrap">
+  <h2 id="h-edu">Education and skills</h2>
+  <div class="two">
+   <div>
+    <h3>Harran University</h3>
+    <p class="meta">B.Sc. in Computer Engineering, Şanlıurfa, Türkiye. September 2023 to fall 2027 (expected)</p>
+    <p>Highest grade in Recommender System Algorithms, Bioinformatics Algorithms, Algorithm Design and Analysis, Database Management Systems, Computer Networks, Statistics, and Agile Methods in Software Development.</p>
+    <p>Since 2024 I have been the Faculty of Engineering Unit Representative in the Social Contribution Coordination Office.</p>
+    <div class="free">
+     <figure><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#a8d8ee" d="M0 72h120v18H0z"/><path fill="#cf3219" d="M36 12h26l3 26c10 3 22 4 25 14 1 5 0 8-1 10H36z"/><path fill="#9c2210" d="M36 52h54c0 5 0 8-1 10H36z"/><path stroke="#fff" stroke-width="3" d="M52 22h12M52 30h13M53 38h13"/><path fill="none" stroke="#32102e" stroke-width="4" stroke-linecap="round" d="M44 62v9M80 62v9M34 72h56c6 0 9-3 9-7"/></svg><figcaption>Ice skating</figcaption></figure>
+     <figure><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#32102e" d="M8 14h104v18H8z"/><path fill="#fff" d="M12 32h96v46H12z"/><path stroke="#cbb8c8" stroke-width="2" d="M28 32v46M44 32v46M60 32v46M76 32v46M92 32v46"/><path fill="#32102e" d="M23 32h10v28H23zM39 32h10v28H39zM71 32h10v28H71zM87 32h10v28H87z"/><path fill="#cf3219" d="M8 28h104v4H8z"/></svg><figcaption>Piano</figcaption></figure>
+     <figure><svg viewBox="0 0 120 90" aria-hidden="true"><circle cx="94" cy="24" r="11" fill="#f7ba30"/><path fill="#7a5b8c" d="M50 90 86 36l34 50v4z"/><path fill="#32102e" d="M0 90 42 20l46 70z"/><path fill="#fff" d="M42 20l15 23-8-3-6 6-7-6-7 1z"/><path fill="none" stroke="#f7ba30" stroke-width="3" stroke-dasharray="6 5" d="M24 88c14-6 2-12 14-18s0-10 8-16"/></svg><figcaption>Hiking</figcaption></figure>
+    </div>
+   </div>
+   <dl>
+    <div><dt>Programming</dt><dd>Python, Dart, TypeScript, C++</dd></div>
+    <div><dt>Mobile and backend</dt><dd>Flutter, FastAPI, Firebase, REST APIs</dd></div>
+    <div><dt>Testing</dt><dd>Cypress, test automation, manual testing, functional, interface and regression testing</dd></div>
+    <div><dt>Machine learning and text analysis</dt><dd>scikit-learn, TF-IDF, logistic regression, EasyOCR, Llama, rule-based text analysis, data preprocessing</dd></div>
+    <div><dt>Tools</dt><dd>Git, GitHub, Jira, Confluence, Figma, Google Play Console</dd></div>
+    <div><dt>Languages</dt><dd>Turkish (native), English (B2), Turkish Sign Language (certificate)</dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+</main>
+
+<section class="end" id="contact" aria-labelledby="h-con">
+ <div class="wrap">
+  <div class="txt">
+   <h2 id="h-con">Contact</h2>
+   <p>If you have a task for a trainee in summer 2027, please write to me. I’m applying for an Erasmus+ grant, so I would not need a salary.</p>
+   <p class="mail"><a href="mailto:esranuraydgd@gmail.com">esranuraydgd@gmail.com</a></p>
+   <div class="acts">
+    <button class="btn" type="button" data-copy="esranuraydgd@gmail.com">Copy email</button>
+    <a class="btn" href="https://github.com/moonwsb">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/esranur-aydogdu">LinkedIn</a>
+   </div>
+  </div>
+  <div class="last" aria-hidden="true"><svg width="86" viewBox="0 0 98 120"><use href="#jam"/></svg><svg width="104" viewBox="0 0 106 160"><use href="#tea"/></svg><svg width="126" viewBox="0 0 148 114"><use href="#wafers"/></svg></div>
+ </div>
+</section>
+<footer><div class="wrap">Esranur Aydoğdu, Computer Engineering student at Harran University</div></footer>
+
+<script>
+{
+/* The keyword rules of the Food Analysis server (app.py), without the OCR and the classifiers. */
+const GLUTEN=['wheat','barley','rye','malt','semolina','durum','graham','spelt','kamut','einkorn','triticale','bulgur','couscous','farro','seitan','gluten','buğday','arpa','çavdar','irmik','kepek','kuskus','makarna unu'];
+const GLUTEN_FREE=['gluten free','glutenfree','no gluten','without gluten','free from gluten','glutensiz','gluten içermez','gluten yoktur','gluten yok','çölyak hastaları için uygun'];
+const SUGAR=['sugar','şeker','glucose','glikoz','fructose','fruktoz','sucrose','sükroz','dextrose','dekstroz','maltose','maltoz','maltodextrin','maltodekstrin','corn syrup','mısır şurubu','high fructose corn syrup','hfcs','glucose syrup','glikoz şurubu','nişasta şurubu','honey','bal','molasses','pekmez','agave','caramel','karamel'];
+const SUGAR_FREE=['sugar free','sugarfree','no added sugar','no sugar added','without added sugar','zero sugar','0 sugar','şekersiz','şeker ilavesiz','şeker içermez','ilave şeker içermez','düşük şekerli','diyabetik','diyabetiklere uygun','diabetic','diabetic friendly'];
+const GRAMS=[/of\s*which\s*sugars?\s*[:-]?\s*(\d+[.,]?\d*)\s*g/,/bunlardan\s*sekerler?\s*[:-]?\s*(\d+[.,]?\d*)\s*g/,/sekerler?\s*[:-]?\s*(\d+[.,]?\d*)\s*g/,/sugars?\s*[:-]?\s*(\d+[.,]?\d*)\s*g/];
+const LOW=5,HIGH=22.5;
+
+const TR={ç:'c',ğ:'g',ı:'i',İ:'i',ö:'o',ş:'s',ü:'u',â:'a',î:'i',û:'u'};
+const ascii=t=>[...t].map(c=>TR[c]||TR[c.toLowerCase()]||c.toLowerCase()).join('');
+const plain=t=>ascii(t).replace(/[^a-z0-9]/g,' ');
+/* Returns [start, end] pairs, so the page can mark the words where they stand. */
+const find=(text,words)=>words.flatMap(w=>[...text.matchAll(new RegExp('\\b'+plain(w).replace(/ +/g,' +')+'\\b','g'))].map(m=>[m.index,m.index+m[0].length]));
+const scan=(text,words,claims)=>{
+ let t=plain(text);
+ const free=find(t,claims);
+ for(const [a,b] of free)t=t.slice(0,a)+' '.repeat(b-a)+t.slice(b);
+ return {free,hits:find(t,words)};
+};
+const grams=text=>{const t=ascii(text);for(const g of GRAMS){const m=t.match(g);if(m)return parseFloat(m[1].replace(',','.'))}return null};
+
+/* Made-up products */
+const LABELS={
+ corn:['Mısır gevreği','Corn flakes','Mısır, şeker, tuz, arpa malt özü.','Corn, sugar, salt, barley malt extract.',8],
+ wafer:['Kakaolu gofret','Cocoa wafer','Buğday unu, şeker, palm yağı, glikoz şurubu, kakao, tuz.','Wheat flour, sugar, palm oil, glucose syrup, cocoa, salt.',38],
+ bulgur:['Pilavlık bulgur','Bulgur','%100 buğday.','100% wheat.',.4],
+ rice:['Pirinç patlağı','Rice cakes','Pirinç, deniz tuzu. Glutensiz.','Rice, sea salt. Gluten-free.',.5],
+ honey:['Süzme bal','Strained honey','Bal.','Honey.',81],
+ paste:['Domates salçası','Tomato paste','Domates, tuz.','Tomatoes, salt.',13],
+ jam:['Vişne reçeli','Sour cherry jam','Vişne, şeker, glikoz şurubu, pektin, sitrik asit.','Sour cherries, sugar, glucose syrup, pectin, citric acid.',62],
+ tea:['Siyah çay','Black tea','Siyah çay.','Black tea.',null]
+};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+let product='corn',mode='gs';
+
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
+const found={g:[],s:[]};
+/* Writes one line of the label into a node and marks what the rules found. */
+const write=(node,text)=>{
+ const spans=[];
+ const add=(list,cls,key)=>{
+  list.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
+  const out=[];
+  for(const [a,b] of list){const p=out.at(-1);if(p&&/^\s*$/.test(text.slice(p[1],a)))p[1]=Math.max(p[1],b);else out.push([a,b])}
+  for(const [a,b] of out){spans.push([a,b,cls]);if(key)found[key].push(text.slice(a,b))}
+ };
+ if(mode.includes('g')){const r=scan(text,GLUTEN,GLUTEN_FREE);add(r.hits,'','g');add(r.free,'f')}
+ if(mode.includes('s')){const r=scan(text,SUGAR,SUGAR_FREE);add(r.hits,'s','s');add(r.free,'f')}
+ spans.sort((a,b)=>a[0]-b[0]);
+ let at=0;
+ for(const [a,b,cls] of spans){if(a<at)continue;node.append(text.slice(at,a),el('mark',cls,text.slice(a,b)));at=b}
+ node.append(text.slice(at));
+ return node;
+};
+const block=(name,badge,cls,words,chip,note)=>{
+ const d=el('div'),h=el('p','t',name+' ');
+ h.append(el('em',cls,badge));d.append(h);
+ if(note)d.append(el('p','',note));
+ const seen=[...new Map(words.map(w=>[w.toLocaleLowerCase('tr'),w])).values()];
+ if(seen.length){const c=el('p','chips');for(const w of seen)c.append(el('span','chip '+chip,w));d.append(c)}
+ return d;
+};
+const show=()=>{
+ const [tr,en,a,b,g]=LABELS[product];
+ found.g=[];found.s=[];
+ const nm=el('p','nm'),t=write(el('span'),tr),e=write(el('small'),en),pa=el('p'),pb=el('p');
+ t.lang='tr';nm.append(t,e);pa.lang='tr';
+ write(pa,'İçindekiler: '+a);write(pb,'Ingredients: '+b);
+ const rows=[nm,pa,pb];
+ if(g!=null){const p=el('p','per');p.append('100 g: ',Object.assign(el('span','','şekerler'),{lang:'tr'}),` / sugars ${g} g`);rows.push(p)}
+ $('#label').replaceChildren(...rows);
+ const all=[tr,en,a,b,g==null?'':`100 g: şekerler / sugars ${g} g`].join(' '),out=[];
+ if(mode.includes('g')){
+  const claim=scan(all,GLUTEN,GLUTEN_FREE).free.length,n=found.g.length;
+  out.push(block('Gluten',n?'words found':'no word found',n?'r':'',found.g,'',!n&&claim?'The label says gluten-free.':''));
+ }
+ if(mode.includes('s')){
+  const x=grams(all),lv=x==null?null:x<LOW?'low':x<=HIGH?'medium':'high';
+  out.push(block('Sugar',lv?`${lv}, ${x} g`:found.s.length?'words found':'no word found',lv==='high'?'r':lv==='medium'?'o':'',found.s,'s'));
+ }
+ $('#result').replaceChildren(...out);
+ for(const p of $$('.pack'))p.setAttribute('aria-pressed',p.dataset.p===product);
+ for(const m of $$('.modes button'))m.setAttribute('aria-pressed',m.dataset.m===mode);
+};
+for(const p of $$('.pack'))p.addEventListener('click',()=>{product=p.dataset.p;show()});
+for(const m of $$('.modes button'))m.addEventListener('click',()=>{mode=m.dataset.m;show()});
+
+for(const b of $$('[data-copy]'))b.addEventListener('click',async()=>{
+ const t=b.textContent;
+ try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch{b.textContent='Could not copy'}
+ setTimeout(()=>{b.textContent=t},1800);
+});
+}
+</script>
+</body>
+</html>
