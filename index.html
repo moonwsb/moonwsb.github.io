@@ -22,22 +22,20 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Gabarito:wght@400..800&family=Paytone+One&display=swap">
 <style>
 :root{color-scheme:light dark;--side:max(5vw,16px);
---bg:#fff;--ink:#32102e;--mut:#6a4a65;--rule:#e7dce5;
---cream:#fff6e5;--text-color:var(--ink);--on-ink:var(--cream);
+--cream:#fff6e5;--bg:var(--cream);--ink:#32102e;--mut:#6a4a65;--rule:#e7dce5;
 --wall:#a5dcc8;--grout:#93cfb9;--trim:#7cc1a9;--cast:#79bda5;--sun:#ffffff3d;--tile:#d4efe5;
 --peach:#ffcfa3;--peach-cast:#eeb07a;--plum:#32102e;--work:#32102e;
 --red:#cf3219;--on-red:var(--cream);--gold:#f7ba30;
 --head:"Paytone One","Segoe UI Black","Arial Black",system-ui,sans-serif;--name:"Paytone One",Gabarito,"Trebuchet MS",system-ui,sans-serif;--text:Gabarito,"Trebuchet MS",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root{
---bg:#1b0f1a;--ink:#f7ebf3;--mut:#cdb8c8;--rule:#452c42;
---text-color:var(--cream);--on-ink:var(--bg);
+--bg:#1b0f1a;--ink:var(--cream);--mut:#cdb8c8;--rule:#452c42;
 --wall:#14433a;--grout:#1b5247;--trim:#22665a;--cast:#0c2f28;--sun:#ffffff0a;--tile:#1b4a41;
 --peach:#5a3420;--peach-cast:#3e2213;--plum:#0f060e;--work:#2c1229;
 --red:#ff8d75;--on-red:#2b0d14}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 .hero,.band,.end{overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--text-color);font:400 17px/1.55 var(--text);font-synthesis:none;overflow-x:hidden;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--text);font-synthesis:none;overflow-x:hidden;overflow-x:clip}
 a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
 a:hover{color:var(--red)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
@@ -56,8 +54,8 @@ p{margin:0;text-wrap:pretty}
 .btn:hover{color:inherit;background:color-mix(in srgb,var(--ink) 10%,transparent)}
 .btn.main{background:var(--red);border-color:var(--red);color:var(--on-red)}
 .btn.main:hover{background:color-mix(in srgb,var(--red) 86%,#000);color:var(--on-red)}
-.skip{position:absolute;left:16px;top:-90px;z-index:9;background:var(--ink);color:var(--on-ink);padding:12px 16px;border-radius:8px}
-.skip:focus{top:12px;color:var(--on-ink)}
+.skip{position:absolute;left:16px;top:-90px;z-index:9;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px}
+.skip:focus{top:12px;color:var(--bg)}
 .fp{font-family:var(--name);font-weight:800;text-anchor:middle}
 .fa{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:800;text-anchor:middle}
 svg{display:block}
@@ -88,10 +86,10 @@ nav a:hover{color:inherit;text-decoration:underline;text-decoration-color:var(--
 .pack:focus-visible{outline-offset:6px}
 
 .phone{color:#202521;background:#1d0b1b;border-radius:38px;padding:11px;box-shadow:0 0 0 2px #4b2a46 inset,13px 13px 0 #32102e2b}
-.scr{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:#f2efe8;height:100%}
+.scr{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:#ede5d7;height:100%}
 .bar{background:#315b52;color:var(--cream);font-weight:750;text-align:center;padding:14px 10px 12px}
 .photo{margin:12px 12px 0;padding:10px;border-radius:8px;background:#dcebe4;flex:1 0 auto;display:grid;align-items:center}
-.paper{background-color:#fff;padding:14px 15px;font-size:15px;line-height:1.42}
+.paper{background-color:var(--cream);padding:14px 15px;font-size:15px;line-height:1.42}
 .paper p+p{margin-top:7px}
 .paper .nm{font:800 19px/1.15 var(--name);color:#32102e}
 .paper .nm small{display:block;font:600 14px/1.3 var(--text);color:#5e6661}
@@ -99,7 +97,7 @@ nav a:hover{color:inherit;text-decoration:underline;text-decoration-color:var(--
 mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;color:inherit;border-radius:3px;padding:1px 2px;margin:0 -2px;background:linear-gradient(var(--m) 0 0) 0 0/100% 100% no-repeat;animation:sweep .45s ease-out both}
 mark,.chip{--m:#ffc7b8}.s{--m:#ffdf7e}.f{--m:#b4e6d3}
 @keyframes sweep{from{background-size:0 100%}}
-.res{margin:10px 12px 0;padding:12px 14px;border-radius:8px;background:#fff;border:1px solid #d8d2c6;font-size:15px;line-height:1.35}
+.res{margin:10px 12px 0;padding:12px 14px;border-radius:8px;background:var(--cream);border:1px solid #d8d2c6;font-size:15px;line-height:1.35}
 .res .t{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0;font-size:17px;font-weight:750;color:#315b52}
 .res em{font:600 13px/1 var(--text);padding:6px 9px;border-radius:99px;background:#e7f3ee;color:#0b5d55;white-space:nowrap}
 .res em.r{background:#fde4e1;color:#a51d1d}.res em.o{background:#ffecc9;color:#834700}
@@ -107,7 +105,7 @@ mark,.chip{--m:#ffc7b8}.s{--m:#ffdf7e}.f{--m:#b4e6d3}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .chip{background:var(--m);padding:3px 8px;border-radius:5px;font-size:14px}
 .modes{display:flex;gap:8px;padding:12px}
-.modes button{flex:1;min-height:44px;border:0;border-radius:7px;background:#fff;color:#303632;font:650 16px/1 var(--text);cursor:pointer}
+.modes button{flex:1;min-height:44px;border:0;border-radius:7px;background:var(--cream);color:#303632;font:650 16px/1 var(--text);cursor:pointer}
 .modes button[aria-pressed=true]{background:#315b52;color:var(--cream)}
 .modes button:focus-visible{outline-color:#32102e;outline-offset:1px}
 .cap{color:var(--mut);font-size:15px;line-height:1.5;padding-top:16px}
@@ -157,7 +155,7 @@ mark,.chip{--m:#ffc7b8}.s{--m:#ffdf7e}.f{--m:#b4e6d3}
 @media (max-width:859px){.trio figure{background:var(--peach);margin-inline:calc(50% - 50vw);min-height:200px}.trio figure svg{max-width:210px}.trio article+article{margin-top:34px}}
 
 /* Experience */
-.work{background:var(--work);color:var(--cream);--red:#ff8d75;--mut:#d3bccd;--ink:#f7ebf3}
+.work{background:var(--work);color:var(--cream);--red:#ff8d75;--mut:#d3bccd;--ink:var(--cream)}
 .work .role{margin-top:22px}
 .tests{display:grid;gap:30px clamp(34px,5vw,80px);margin-top:30px;align-items:start}
 @media (min-width:860px){.tests{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
@@ -313,15 +311,15 @@ footer .wrap{padding-block:18px 22px}
    </div>
   </div>
   <ol class="steps">
-   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#f7ba30" d="M18 36h62v84H18z"/><path fill="#c58512" d="M80 36l12-8v92H80z"/><path fill="#ffdc8a" d="M18 36l12-8h62l-12 8z"/><path fill="#ffe9b3" d="M26 82h46v26H26z"/><rect x="88" y="10" width="62" height="118" rx="11" fill="#32102e"/><rect x="94" y="18" width="50" height="84" rx="4" fill="#fff"/><path stroke="#32102e" stroke-width="4" d="M104 42h30M104 53h30M104 64h22M104 75h27"/><path fill="none" stroke="#cf3219" stroke-width="3.5" d="M99 33v-8h8M131 25h8v8M139 84v8h-8M107 92h-8v-8"/><circle cx="119" cy="112" r="6" fill="#fff"/></svg><h4>Photo</h4><p>The Flutter app takes a photo of the label or opens one from the gallery.</p></li>
-   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#fff" d="M10 14h160v106H10z"/><g fill="#32102e" font-size="23" font-weight="700"><text x="25" y="48">Buğday</text><text x="118" y="48">unu</text><text x="25" y="84">şeker</text><text x="96" y="84">sugar</text></g><path fill="none" stroke="#cf3219" stroke-width="2.5" d="M20 27h86v30H20zM113 27h48v30h-48zM20 63h64v30H20zM91 63h66v30H91z"/><path stroke="#d9c8d6" stroke-width="5" d="M21 108h138"/></svg><h4>Text</h4><p>A FastAPI server reads the Turkish and English text in the photo with EasyOCR.</p></li>
-   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#fff" d="M14 18h70v84H14z"/><path fill="#ffc7b8" d="M22 30h40v13H22z"/><path fill="#ffdf7e" d="M22 66h32v13H22z"/><path stroke="#32102e" stroke-width="4" d="M26 36.500h32M22 54h50M26 72.500h24M22 90h44"/><path fill="none" stroke="var(--ink)" stroke-width="3" d="M100 18v84h70"/><path fill="none" stroke="#cf3219" stroke-width="4.5" stroke-linecap="round" d="M104 96c26-1 26-6 32-34s10-34 30-35"/><path stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="5 5" d="M100 62h68"/><circle cx="136" cy="62" r="6" fill="#f7ba30" stroke="#32102e" stroke-width="3"/></svg><h4>Findings</h4><p>Keyword rules in both languages and two classifiers look for gluten and sugar. The classifiers use <span class="nb">TF-IDF</span> with logistic regression and were trained on English data.</p></li>
-   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#fff" d="M26 14h130a10 10 0 0 1 10 10v62a10 10 0 0 1-10 10H70l-22 20V96H26a10 10 0 0 1-10-10V24a10 10 0 0 1 10-10z"/><g fill="#32102e" font-size="21" font-weight="600"><text x="28" y="45">Dekstroz bir</text><text x="28" y="74">şekerdir.</text></g></svg><h4>Explanation</h4><p>Llama can put the finding into plain Turkish. I added this step in December 2026. It is optional and cannot change the result.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="#f7ba30" d="M18 36h62v84H18z"/><path fill="#c58512" d="M80 36l12-8v92H80z"/><path fill="#ffdc8a" d="M18 36l12-8h62l-12 8z"/><path fill="#ffe9b3" d="M26 82h46v26H26z"/><rect x="88" y="10" width="62" height="118" rx="11" fill="#32102e"/><rect x="94" y="18" width="50" height="84" rx="4" fill="var(--cream)"/><path stroke="#32102e" stroke-width="4" d="M104 42h30M104 53h30M104 64h22M104 75h27"/><path fill="none" stroke="#cf3219" stroke-width="3.5" d="M99 33v-8h8M131 25h8v8M139 84v8h-8M107 92h-8v-8"/><circle cx="119" cy="112" r="6" fill="var(--cream)"/></svg><h4>Photo</h4><p>The Flutter app takes a photo of the label or opens one from the gallery.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="var(--cream)" d="M10 14h160v106H10z"/><g fill="#32102e" font-size="23" font-weight="700"><text x="25" y="48">Buğday</text><text x="118" y="48">unu</text><text x="25" y="84">şeker</text><text x="96" y="84">sugar</text></g><path fill="none" stroke="#cf3219" stroke-width="2.5" d="M20 27h86v30H20zM113 27h48v30h-48zM20 63h64v30H20zM91 63h66v30H91z"/><path stroke="#d9c8d6" stroke-width="5" d="M21 108h138"/></svg><h4>Text</h4><p>A FastAPI server reads the Turkish and English text in the photo with EasyOCR.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="var(--cream)" d="M14 18h70v84H14z"/><path fill="#ffc7b8" d="M22 30h40v13H22z"/><path fill="#ffdf7e" d="M22 66h32v13H22z"/><path stroke="#32102e" stroke-width="4" d="M26 36.500h32M22 54h50M26 72.500h24M22 90h44"/><path fill="none" stroke="var(--ink)" stroke-width="3" d="M100 18v84h70"/><path fill="none" stroke="#cf3219" stroke-width="4.5" stroke-linecap="round" d="M104 96c26-1 26-6 32-34s10-34 30-35"/><path stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="5 5" d="M100 62h68"/><circle cx="136" cy="62" r="6" fill="#f7ba30" stroke="#32102e" stroke-width="3"/></svg><h4>Findings</h4><p>Keyword rules in both languages and two classifiers look for gluten and sugar. The classifiers use <span class="nb">TF-IDF</span> with logistic regression and were trained on English data.</p></li>
+   <li><svg viewBox="0 0 180 120" aria-hidden="true"><path fill="var(--cream)" d="M26 14h130a10 10 0 0 1 10 10v62a10 10 0 0 1-10 10H70l-22 20V96H26a10 10 0 0 1-10-10V24a10 10 0 0 1 10-10z"/><g fill="#32102e" font-size="21" font-weight="600"><text x="28" y="45">Dekstroz bir</text><text x="28" y="74">şekerdir.</text></g></svg><h4>Explanation</h4><p>Llama can put the finding into plain Turkish. I added this step in December 2026. It is optional and cannot change the result.</p></li>
   </ol>
 
   <div class="trio">
    <article>
-    <figure><svg width="164" viewBox="0 0 164 138" aria-hidden="true"><path fill="none" stroke="#5d4037" stroke-width="9" d="M58 30V18a10 10 0 0 1 10-10h28a10 10 0 0 1 10 10v12"/><rect y="28" width="164" height="110" rx="15" fill="#9db8a0"/><path fill="#7a987e" d="M138 28h11a15 15 0 0 1 15 15v80a15 15 0 0 1-15 15h-11z"/><path fill="#fff" fill-opacity=".35" d="M8 44c0-6 3-9 8-9-2 3-3 6-3 11v64c0 6-5 6-5 0z"/><path fill="#5d4037" d="M26 28h13v110H26zM125 28h13v110h-13z"/><path fill="#f7ba30" d="M23 52h19v13H23zM122 52h19v13h-19z"/><path fill="#5d4037" d="M28 56h9v5h-9zM127 56h9v5h-9z"/><rect x="44" y="77" width="76" height="31" rx="5" fill="#fff"/><text class="fp" x="82" y="98" font-size="14.5" fill="#5d4037">TripPack</text><circle cx="66" cy="54" r="14" fill="#8cc0ec"/><path fill="#fff" d="M55 62l9-14 5 7 3-4 7 11z"/><path fill="#cf3219" d="M88 44h26l-5 8 5 8H88z"/></svg></figure>
+    <figure><svg width="164" viewBox="0 0 164 138" aria-hidden="true"><path fill="none" stroke="#5d4037" stroke-width="9" d="M58 30V18a10 10 0 0 1 10-10h28a10 10 0 0 1 10 10v12"/><rect y="28" width="164" height="110" rx="15" fill="#9db8a0"/><path fill="#7a987e" d="M138 28h11a15 15 0 0 1 15 15v80a15 15 0 0 1-15 15h-11z"/><path fill="#fff" fill-opacity=".35" d="M8 44c0-6 3-9 8-9-2 3-3 6-3 11v64c0 6-5 6-5 0z"/><path fill="#5d4037" d="M26 28h13v110H26zM125 28h13v110h-13z"/><path fill="#f7ba30" d="M23 52h19v13H23zM122 52h19v13h-19z"/><path fill="#5d4037" d="M28 56h9v5h-9zM127 56h9v5h-9z"/><rect x="44" y="77" width="76" height="31" rx="5" fill="var(--cream)"/><text class="fp" x="82" y="98" font-size="14.5" fill="#5d4037">TripPack</text><circle cx="66" cy="54" r="14" fill="#8cc0ec"/><path fill="#fff" d="M55 62l9-14 5 7 3-4 7 11z"/><path fill="#cf3219" d="M88 44h26l-5 8 5 8H88z"/></svg></figure>
     <div class="txt"><h3>TripPack</h3><p class="meta">Flutter, Firebase. Autumn 2025</p>
     <p>My first mobile app: a travel journal that keeps trips, dates and notes together. It has sign-in, and the list of trips updates live from Cloud Firestore. I built the Android release and shared it with testers through Google Play Console.</p>
     <p class="links"><a href="https://github.com/moonwsb/trippack">Code on GitHub</a></p></div>
@@ -333,7 +331,7 @@ footer .wrap{padding-block:18px 22px}
     <p class="links"><a href="https://github.com/moonwsb/confidential-healthcare-research">Short overview</a></p></div>
    </article>
    <article>
-    <figure><svg width="210" viewBox="0 0 210 150" aria-hidden="true"><rect width="210" height="150" rx="6" fill="#32102e"/><path fill="#fff" d="M9 9h192v132H9z"/><g fill="none" stroke="#c9b7c6" stroke-width="5"><path d="M28 86 66 40l50 26 46-38 18 52M66 40l96-12M28 86l44 34 60 4 48-44M72 120l44-54"/></g><path fill="none" stroke="#cf3219" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" d="M28 86l44 34 44-54 64 14"/><g fill="#fff" stroke="#32102e" stroke-width="4"><circle cx="66" cy="40" r="8"/><circle cx="162" cy="28" r="8"/><circle cx="132" cy="124" r="8"/><circle cx="72" cy="120" r="8"/><circle cx="116" cy="66" r="8"/></g><g fill="#f7ba30" stroke="#32102e" stroke-width="4"><circle cx="28" cy="86" r="10"/><circle cx="180" cy="80" r="10"/></g><g font-size="13" font-weight="700" fill="#32102e" text-anchor="middle"><text x="38" y="58">4</text><text x="42" y="116">3</text><text x="94" y="48">5</text><text x="86" y="90">4</text><text x="104" y="135">6</text><text x="112" y="26">9</text><text x="134" y="46">4</text><text x="148" y="90">6</text><text x="166" y="113">5</text><text x="183" y="53">3</text></g></svg></figure>
+    <figure><svg width="210" viewBox="0 0 210 150" aria-hidden="true"><rect width="210" height="150" rx="6" fill="#32102e"/><path fill="var(--cream)" d="M9 9h192v132H9z"/><g fill="none" stroke="#c9b7c6" stroke-width="5"><path d="M28 86 66 40l50 26 46-38 18 52M66 40l96-12M28 86l44 34 60 4 48-44M72 120l44-54"/></g><path fill="none" stroke="#cf3219" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" d="M28 86l44 34 44-54 64 14"/><g fill="var(--cream)" stroke="#32102e" stroke-width="4"><circle cx="66" cy="40" r="8"/><circle cx="162" cy="28" r="8"/><circle cx="132" cy="124" r="8"/><circle cx="72" cy="120" r="8"/><circle cx="116" cy="66" r="8"/></g><g fill="#f7ba30" stroke="#32102e" stroke-width="4"><circle cx="28" cy="86" r="10"/><circle cx="180" cy="80" r="10"/></g><g font-size="13" font-weight="700" fill="#32102e" text-anchor="middle"><text x="38" y="58">4</text><text x="42" y="116">3</text><text x="94" y="48">5</text><text x="86" y="90">4</text><text x="104" y="135">6</text><text x="112" y="26">9</text><text x="134" y="46">4</text><text x="148" y="90">6</text><text x="166" y="113">5</text><text x="183" y="53">3</text></g></svg></figure>
     <div class="txt"><h3>Urban transport routing</h3><p class="meta">C++. Algorithm analysis coursework, autumn 2025</p>
     <p>I contributed to a console program that finds routes in a city transport network with Dijkstra’s shortest-path algorithm.</p></div>
    </article>
@@ -370,7 +368,7 @@ footer .wrap{padding-block:18px 22px}
     <p>Since 2024 I have been the Faculty of Engineering Unit Representative in the Social Contribution Coordination Office.</p>
     <div class="free">
      <figure><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#a8d8ee" d="M0 72h120v18H0z"/><path fill="#cf3219" d="M36 12h26l3 26c10 3 22 4 25 14 1 5 0 8-1 10H36z"/><path fill="#9c2210" d="M36 52h54c0 5 0 8-1 10H36z"/><path stroke="#fff" stroke-width="3" d="M52 22h12M52 30h13M53 38h13"/><path fill="none" stroke="#32102e" stroke-width="4" stroke-linecap="round" d="M44 62v9M80 62v9M34 72h56c6 0 9-3 9-7"/></svg><figcaption>Ice skating</figcaption></figure>
-     <figure><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#32102e" d="M8 14h104v18H8z"/><path fill="#fff" d="M12 32h96v46H12z"/><path stroke="#cbb8c8" stroke-width="2" d="M28 32v46M44 32v46M60 32v46M76 32v46M92 32v46"/><path fill="#32102e" d="M23 32h10v28H23zM39 32h10v28H39zM71 32h10v28H71zM87 32h10v28H87z"/><path fill="#cf3219" d="M8 28h104v4H8z"/></svg><figcaption>Piano</figcaption></figure>
+     <figure><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#32102e" d="M8 14h104v18H8z"/><path fill="var(--cream)" d="M12 32h96v46H12z"/><path stroke="#cbb8c8" stroke-width="2" d="M28 32v46M44 32v46M60 32v46M76 32v46M92 32v46"/><path fill="#32102e" d="M23 32h10v28H23zM39 32h10v28H39zM71 32h10v28H71zM87 32h10v28H87z"/><path fill="#cf3219" d="M8 28h104v4H8z"/></svg><figcaption>Piano</figcaption></figure>
      <figure><svg viewBox="0 0 120 90" aria-hidden="true"><circle cx="94" cy="24" r="11" fill="#f7ba30"/><path fill="#7a5b8c" d="M50 90 86 36l34 50v4z"/><path fill="#32102e" d="M0 90 42 20l46 70z"/><path fill="#fff" d="M42 20l15 23-8-3-6 6-7-6-7 1z"/><path fill="none" stroke="#f7ba30" stroke-width="3" stroke-dasharray="6 5" d="M24 88c14-6 2-12 14-18s0-10 8-16"/></svg><figcaption>Hiking</figcaption></figure>
     </div>
    </div>
