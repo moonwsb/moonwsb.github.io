@@ -23,19 +23,21 @@
 <style>
 :root{color-scheme:light dark;--side:max(5vw,16px);
 --bg:#fff;--ink:#32102e;--mut:#6a4a65;--rule:#e7dce5;
+--cream:#fff6e5;--text-color:var(--ink);--on-ink:var(--cream);
 --wall:#a5dcc8;--grout:#93cfb9;--trim:#7cc1a9;--cast:#79bda5;--sun:#ffffff3d;--tile:#d4efe5;
 --peach:#ffcfa3;--peach-cast:#eeb07a;--plum:#32102e;--work:#32102e;
---red:#cf3219;--on-red:#fff;--gold:#f7ba30;
+--red:#cf3219;--on-red:var(--cream);--gold:#f7ba30;
 --head:"Paytone One","Segoe UI Black","Arial Black",system-ui,sans-serif;--name:"Paytone One",Gabarito,"Trebuchet MS",system-ui,sans-serif;--text:Gabarito,"Trebuchet MS",system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root{
 --bg:#1b0f1a;--ink:#f7ebf3;--mut:#cdb8c8;--rule:#452c42;
+--text-color:var(--cream);--on-ink:var(--bg);
 --wall:#14433a;--grout:#1b5247;--trim:#22665a;--cast:#0c2f28;--sun:#ffffff0a;--tile:#1b4a41;
 --peach:#5a3420;--peach-cast:#3e2213;--plum:#0f060e;--work:#2c1229;
 --red:#ff8d75;--on-red:#2b0d14}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 .hero,.band,.end{overflow-x:clip}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--text);font-synthesis:none;overflow-x:hidden;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--text-color);font:400 17px/1.55 var(--text);font-synthesis:none;overflow-x:hidden;overflow-x:clip}
 a{color:inherit;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
 a:hover{color:var(--red)}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
@@ -50,12 +52,12 @@ p{margin:0;text-wrap:pretty}
 .links{display:flex;flex-wrap:wrap;gap:0 22px;font-weight:600;margin-top:6px}
 .links a{display:inline-flex;align-items:center;min-height:44px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.btn{font:600 16px/1 var(--text);display:inline-flex;align-items:center;min-height:46px;padding:0 17px;border:2px solid currentColor;border-radius:10px;background:none;color:inherit;text-decoration:none;cursor:pointer}
-.btn:hover{color:inherit;background:color-mix(in srgb,currentColor 10%,transparent)}
+.btn{font:600 16px/1 var(--text);display:inline-flex;align-items:center;min-height:46px;padding:0 17px;border:2px solid var(--ink);border-radius:10px;background:none;color:inherit;text-decoration:none;cursor:pointer}
+.btn:hover{color:inherit;background:color-mix(in srgb,var(--ink) 10%,transparent)}
 .btn.main{background:var(--red);border-color:var(--red);color:var(--on-red)}
 .btn.main:hover{background:color-mix(in srgb,var(--red) 86%,#000);color:var(--on-red)}
-.skip{position:absolute;left:16px;top:-90px;z-index:9;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px}
-.skip:focus{top:12px;color:var(--bg)}
+.skip{position:absolute;left:16px;top:-90px;z-index:9;background:var(--ink);color:var(--on-ink);padding:12px 16px;border-radius:8px}
+.skip:focus{top:12px;color:var(--on-ink)}
 .fp{font-family:var(--name);font-weight:800;text-anchor:middle}
 .fa{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:800;text-anchor:middle}
 svg{display:block}
@@ -87,7 +89,7 @@ nav a:hover{color:inherit;text-decoration:underline;text-decoration-color:var(--
 
 .phone{color:#202521;background:#1d0b1b;border-radius:38px;padding:11px;box-shadow:0 0 0 2px #4b2a46 inset,13px 13px 0 #32102e2b}
 .scr{display:flex;flex-direction:column;border-radius:28px;overflow:hidden;background:#f2efe8;height:100%}
-.bar{background:#315b52;color:#fff;font-weight:750;text-align:center;padding:14px 10px 12px}
+.bar{background:#315b52;color:var(--cream);font-weight:750;text-align:center;padding:14px 10px 12px}
 .photo{margin:12px 12px 0;padding:10px;border-radius:8px;background:#dcebe4;flex:1 0 auto;display:grid;align-items:center}
 .paper{background-color:#fff;padding:14px 15px;font-size:15px;line-height:1.42}
 .paper p+p{margin-top:7px}
@@ -106,7 +108,7 @@ mark,.chip{--m:#ffc7b8}.s{--m:#ffdf7e}.f{--m:#b4e6d3}
 .chip{background:var(--m);padding:3px 8px;border-radius:5px;font-size:14px}
 .modes{display:flex;gap:8px;padding:12px}
 .modes button{flex:1;min-height:44px;border:0;border-radius:7px;background:#fff;color:#303632;font:650 16px/1 var(--text);cursor:pointer}
-.modes button[aria-pressed=true]{background:#315b52;color:#fff}
+.modes button[aria-pressed=true]{background:#315b52;color:var(--cream)}
 .modes button:focus-visible{outline-color:#32102e;outline-offset:1px}
 .cap{color:var(--mut);font-size:15px;line-height:1.5;padding-top:16px}
 .phone{max-width:430px;margin:26px auto 0}
@@ -155,7 +157,7 @@ mark,.chip{--m:#ffc7b8}.s{--m:#ffdf7e}.f{--m:#b4e6d3}
 @media (max-width:859px){.trio figure{background:var(--peach);margin-inline:calc(50% - 50vw);min-height:200px}.trio figure svg{max-width:210px}.trio article+article{margin-top:34px}}
 
 /* Experience */
-.work{background:var(--work);color:#f7ebf3;--red:#ff8d75;--mut:#d3bccd;--ink:#f7ebf3}
+.work{background:var(--work);color:var(--cream);--red:#ff8d75;--mut:#d3bccd;--ink:#f7ebf3}
 .work .role{margin-top:22px}
 .tests{display:grid;gap:30px clamp(34px,5vw,80px);margin-top:30px;align-items:start}
 @media (min-width:860px){.tests{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
@@ -191,7 +193,7 @@ dt{font-weight:700}dd{margin:0}
 .last{display:flex;align-items:flex-end;justify-content:center;gap:16px}
 .last svg{filter:drop-shadow(8px 0 0 var(--cast));height:auto}
 @media (min-width:860px){.end .wrap{grid-template-columns:minmax(0,1fr) auto}}
-footer{background:var(--plum);color:#f7ebf3;font-size:15px}
+footer{background:var(--plum);color:var(--cream);font-size:15px}
 footer .wrap{padding-block:18px 22px}
 </style>
 </head>
@@ -227,7 +229,7 @@ footer .wrap{padding-block:18px 22px}
 
      <button class="pack" type="button" data-p="wafer" aria-pressed="false"><span><svg style="--w:148" viewBox="0 0 148 114" aria-hidden="true">
       <defs><pattern id="waf" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="skewX(-20)"><path fill="#e9b06a" d="M0 0h7v7H0z"/><path fill="none" stroke="#b9752f" stroke-width="1.5" d="M0 0h7M0 0v7"/></pattern>
-      <g id="gof"><path fill="#4d1d12" d="M0 2l4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 2h136l4-2-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4z"/><path fill="#7a3420" d="M14 0h112v37H14z"/><path fill="#cf3219" d="M14 26h112v11H14z"/><path fill="#fff" fill-opacity=".22" d="M14 0h112v5H14z"/><path fill="#9c5a24" d="M92 13h28l-5 15H87z"/><path fill="url(#waf)" d="M92 8h28l-5 15H87z"/><text class="fp" x="50" y="25" font-size="21" fill="#fff">Gofret</text></g></defs>
+      <g id="gof"><path fill="#4d1d12" d="M0 2l4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 2h136l4-2-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4z"/><path fill="#7a3420" d="M14 0h112v37H14z"/><path fill="#cf3219" d="M14 26h112v11H14z"/><path fill="#fff" fill-opacity=".22" d="M14 0h112v5H14z"/><path fill="#9c5a24" d="M92 13h28l-5 15H87z"/><path fill="url(#waf)" d="M92 8h28l-5 15H87z"/><text class="fp" x="50" y="25" font-size="21" fill="var(--cream)">Gofret</text></g></defs>
       <g id="wafers"><use href="#gof" x="4" y="76"/><use href="#gof" y="38"/><use href="#gof" x="6"/></g></svg><span class="cor"></span></span><b><i>Cocoa wafer</i></b></button>
 
      <button class="pack" type="button" data-p="bulgur" aria-pressed="false"><span><svg style="--w:118" viewBox="0 0 118 158" aria-hidden="true">
@@ -242,7 +244,7 @@ footer .wrap{padding-block:18px 22px}
       <g id="rice"><path fill="#d4e9f7" d="M29 10c3-10 21-10 24 0z"/><rect x="4" y="8" width="74" height="164" rx="8" fill="url(#puf)"/><path fill="#32102e" fill-opacity=".13" d="M64 8h6a8 8 0 0 1 8 8v148a8 8 0 0 1-8 8h-6z"/>
       <path fill="#8cc0ec" d="M2 44h78v92H2z"/><path fill="#5f9bd0" d="M66 44h14v92H66z"/><path fill="#fff" fill-opacity=".4" d="M2 44h5v92H2z"/>
       <text class="fp" x="40" y="72" font-size="19" fill="#32102e">Pirinç</text><text class="fp" x="40" y="93" font-size="16.5" fill="#32102e">patlağı</text>
-      <rect x="8" y="106" width="64" height="20" rx="10" fill="#32102e"/><text x="40" y="120.5" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle">Glutensiz</text></g></svg><span class="cor"></span></span><b><i>Rice cakes</i></b></button>
+      <rect x="8" y="106" width="64" height="20" rx="10" fill="#32102e"/><text x="40" y="120.5" font-size="12.5" font-weight="700" fill="var(--cream)" text-anchor="middle">Glutensiz</text></g></svg><span class="cor"></span></span><b><i>Rice cakes</i></b></button>
     </div>
 
     <div class="row">
@@ -266,7 +268,7 @@ footer .wrap{padding-block:18px 22px}
      <button class="pack" type="button" data-p="tea" aria-pressed="false"><span><svg style="--w:106" viewBox="0 0 106 160" aria-hidden="true"><g id="tea">
       <path fill="#7f9df0" d="M0 26 18 14h88L88 26z"/><path fill="#1f3f9c" d="M88 26l18-12v134l-18 12z"/><path fill="#2f58cc" d="M0 26h88v134H0z"/><path fill="#fff" fill-opacity=".3" d="M0 26h5v134H0z"/>
       <path fill="#d7a22a" d="M30 10v9c0 3 10 6 23 6s23-3 23-6v-9z"/><ellipse cx="53" cy="10" rx="23" ry="7" fill="#f7cb5c"/>
-      <text class="fa" x="44" y="62" font-size="29" fill="#fff">Çay</text>
+      <text class="fa" x="44" y="62" font-size="29" fill="var(--cream)">Çay</text>
       <circle cx="44" cy="110" r="36" fill="#f3f7ff"/><ellipse cx="44" cy="136" rx="22" ry="4.5" fill="#cf3219"/>
       <path fill="#fff" stroke="#32102e" stroke-width="2" d="M31 82c0 12 6 15 6 24s-5 12-5 28h24c0-16-5-19-5-28s6-12 6-24z"/><path fill="#b1331a" d="M33 91c2 6 6 9 6 15s-5 13-5 26h20c0-13-5-19-5-26s4-9 6-15z"/><path fill="#fff" fill-opacity=".5" d="M37 95c2 5 4 7 4 11s-3 9-4 17c-1-11 1-13 1-17s-2-6-1-11z"/></g></svg><span class="cor"></span></span><b><i>Tea</i></b></button>
     </div>
