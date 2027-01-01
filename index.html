@@ -80,7 +80,7 @@ nav a:hover{color:inherit;text-decoration:underline;text-decoration-color:var(--
 .pack svg{width:calc(var(--w) * var(--u));height:auto;filter:drop-shadow(8px 0 0 var(--cast));transition:transform .16s}
 .pack:hover svg{transform:translateY(-5px)}
 .pack b{display:flex;align-items:center;height:58px}
-.pack i{font:600 13.5px/1.1 var(--text);background:#fff;color:#32102e;padding:7px;border-radius:3px;box-shadow:0 2px 0 #0004;white-space:nowrap}
+.pack i{font:600 13.5px/1.1 var(--text);background:var(--cream);color:#32102e;padding:7px;border-radius:3px;box-shadow:0 2px 0 #0004;white-space:nowrap}
 .pack[aria-pressed=true] i{background:var(--gold)}
 .cor{--c:linear-gradient(#cf3219 0 0);background:var(--c) 0 0/20px 4px,var(--c) 0 0/4px 20px,var(--c) 100% 0/20px 4px,var(--c) 100% 0/4px 20px,var(--c) 0 100%/20px 4px,var(--c) 0 100%/4px 20px,var(--c) 100% 100%/20px 4px,var(--c) 100% 100%/4px 20px;background-repeat:no-repeat}
 .pack .cor{display:none;position:absolute;inset:-12px;margin:0;pointer-events:none}
@@ -219,58 +219,58 @@ footer .wrap{padding-block:18px 22px}
    <div class="shelf" role="group" aria-label="Products on the shelf">
     <div class="row">
      <button class="pack" type="button" data-p="corn" aria-pressed="true"><span><svg style="--w:122" viewBox="0 0 122 180" aria-hidden="true"><g id="corn">
-      <path fill="#ffdc8a" d="M0 16 22 4h100l-22 12z"/><path fill="#c58512" d="M100 16 122 4v164l-22 12z"/><path fill="#f7ba30" d="M0 16h100v164H0z"/><path fill="#fff" fill-opacity=".4" d="M0 16h5v164H0z"/>
+      <path fill="#ffdc8a" d="M0 16 22 4h100l-22 12z"/><path fill="#c58512" d="M100 16 122 4v164l-22 12z"/><path fill="#f7ba30" d="M0 16h100v164H0z"/><path fill="var(--cream)" fill-opacity=".4" d="M0 16h5v164H0z"/>
       <circle cx="51" cy="132" r="42" fill="#ffe9b3"/>
       <text class="fp" x="51" y="49" font-size="26" fill="#cf3219">Mısır</text><text class="fp" x="51" y="74" font-size="22" fill="#cf3219">gevreği</text>
       <g fill="#e07f14"><path id="flake" d="M22 112c3-6 12-7 15-1s-3 10-9 9-9-2-6-8z"/><path d="M60 98c5-5 13-3 14 3s-6 8-11 6-7-5-3-9z"/><path d="M40 96c4-4 12-3 12 2s-5 7-10 5-5-4-2-7z"/></g>
-      <path fill="#32102e" d="M12 130h78c0 25-17 40-39 40s-39-15-39-40z"/><ellipse cx="51" cy="130" rx="39" ry="9" fill="#fff"/>
+      <path fill="#32102e" d="M12 130h78c0 25-17 40-39 40s-39-15-39-40z"/><ellipse cx="51" cy="130" rx="39" ry="9" fill="var(--cream)"/>
       <g fill="#f09a2a"><path d="M24 126c4-6 14-6 16 0s-6 8-11 7-8-2-5-7z"/><path d="M46 122c5-5 14-3 14 3s-7 7-12 5-6-4-2-8z"/><path d="M63 127c4-5 13-4 14 1s-6 7-10 6-7-3-4-7z"/></g>
-      <path fill="#fff" fill-opacity=".2" d="M19 142c2 11 9 19 18 23-9-8-12-14-13-22z"/></g></svg><span class="cor"></span></span><b><i>Corn flakes</i></b></button>
+      <path fill="var(--cream)" fill-opacity=".2" d="M19 142c2 11 9 19 18 23-9-8-12-14-13-22z"/></g></svg><span class="cor"></span></span><b><i>Corn flakes</i></b></button>
 
      <button class="pack" type="button" data-p="wafer" aria-pressed="false"><span><svg style="--w:148" viewBox="0 0 148 114" aria-hidden="true">
       <defs><pattern id="waf" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="skewX(-20)"><path fill="#e9b06a" d="M0 0h7v7H0z"/><path fill="none" stroke="#b9752f" stroke-width="1.5" d="M0 0h7M0 0v7"/></pattern>
-      <g id="gof"><path fill="#4d1d12" d="M0 2l4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 2h136l4-2-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4z"/><path fill="#7a3420" d="M14 0h112v37H14z"/><path fill="#cf3219" d="M14 26h112v11H14z"/><path fill="#fff" fill-opacity=".22" d="M14 0h112v5H14z"/><path fill="#9c5a24" d="M92 13h28l-5 15H87z"/><path fill="url(#waf)" d="M92 8h28l-5 15H87z"/><text class="fp" x="50" y="25" font-size="21" fill="var(--cream)">Gofret</text></g></defs>
+      <g id="gof"><path fill="#4d1d12" d="M0 2l4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 2h136l4-2-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4z"/><path fill="#7a3420" d="M14 0h112v37H14z"/><path fill="#cf3219" d="M14 26h112v11H14z"/><path fill="var(--cream)" fill-opacity=".22" d="M14 0h112v5H14z"/><path fill="#9c5a24" d="M92 13h28l-5 15H87z"/><path fill="url(#waf)" d="M92 8h28l-5 15H87z"/><text class="fp" x="50" y="25" font-size="21" fill="var(--cream)">Gofret</text></g></defs>
       <g id="wafers"><use href="#gof" x="4" y="76"/><use href="#gof" y="38"/><use href="#gof" x="6"/></g></svg><span class="cor"></span></span><b><i>Cocoa wafer</i></b></button>
 
      <button class="pack" type="button" data-p="bulgur" aria-pressed="false"><span><svg style="--w:118" viewBox="0 0 118 158" aria-hidden="true">
       <defs><pattern id="gra" width="10" height="9" patternUnits="userSpaceOnUse"><path fill="#cf8b22" d="M0 0h10v9H0z"/><ellipse cx="3" cy="2.6" rx="2.8" ry="1.8" fill="#f6cb6f" transform="rotate(25 3 2.6)"/><ellipse cx="7.6" cy="6.6" rx="2.6" ry="1.7" fill="#eab04a" transform="rotate(-30 7.6 6.6)"/></pattern></defs>
-      <g id="bulgur"><path fill="#fff" d="M9 26C3 66 2 118 8 158h102c6-40 5-92-1-132z"/><path fill="#e6d9e3" d="M92 26c7 40 8 92 2 132h16c6-40 5-92-1-132z"/>
-      <path fill="#2c7a5c" d="M7 6h104v24H7z"/><path fill="#1f5c45" d="M93 6h18v24H93z"/><path fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 4" d="M10 18h98"/>
+      <g id="bulgur"><path fill="var(--cream)" d="M9 26C3 66 2 118 8 158h102c6-40 5-92-1-132z"/><path fill="#e6d9e3" d="M92 26c7 40 8 92 2 132h16c6-40 5-92-1-132z"/>
+      <path fill="#2c7a5c" d="M7 6h104v24H7z"/><path fill="#1f5c45" d="M93 6h18v24H93z"/><path fill="none" stroke="var(--cream)" stroke-width="2" stroke-dasharray="6 4" d="M10 18h98"/>
       <text class="fa" x="57" y="66" font-size="25" fill="#cf3219">Bulgur</text>
       <rect x="18" y="80" width="76" height="60" rx="30" fill="url(#gra)"/><path fill="none" stroke="#32102e" stroke-width="3" d="M48 80h16a30 30 0 0 1 0 60H48a30 30 0 0 1 0-60z"/></g></svg><span class="cor"></span></span><b><i>Bulgur</i></b></button>
 
      <button class="pack" type="button" data-p="rice" aria-pressed="false"><span><svg style="--w:82" viewBox="0 0 82 172" aria-hidden="true">
-      <defs><pattern id="puf" width="12" height="14" patternUnits="userSpaceOnUse"><path fill="#fbf1d8" d="M0 0h12v14H0z"/><circle cx="3" cy="4" r="2.6" fill="#fffdf6"/><circle cx="9" cy="8" r="2.6" fill="#fffdf6"/><circle cx="4" cy="11" r="1.4" fill="#e7d3a4"/><path fill="#d8c08a" d="M0 12.6h12V14H0z"/></pattern></defs>
+      <defs><pattern id="puf" width="12" height="14" patternUnits="userSpaceOnUse"><path fill="#fbf1d8" d="M0 0h12v14H0z"/><circle cx="3" cy="4" r="2.6" fill="var(--cream)"/><circle cx="9" cy="8" r="2.6" fill="var(--cream)"/><circle cx="4" cy="11" r="1.4" fill="#e7d3a4"/><path fill="#d8c08a" d="M0 12.6h12V14H0z"/></pattern></defs>
       <g id="rice"><path fill="#d4e9f7" d="M29 10c3-10 21-10 24 0z"/><rect x="4" y="8" width="74" height="164" rx="8" fill="url(#puf)"/><path fill="#32102e" fill-opacity=".13" d="M64 8h6a8 8 0 0 1 8 8v148a8 8 0 0 1-8 8h-6z"/>
-      <path fill="#8cc0ec" d="M2 44h78v92H2z"/><path fill="#5f9bd0" d="M66 44h14v92H66z"/><path fill="#fff" fill-opacity=".4" d="M2 44h5v92H2z"/>
+      <path fill="#8cc0ec" d="M2 44h78v92H2z"/><path fill="#5f9bd0" d="M66 44h14v92H66z"/><path fill="var(--cream)" fill-opacity=".4" d="M2 44h5v92H2z"/>
       <text class="fp" x="40" y="72" font-size="19" fill="#32102e">Pirinç</text><text class="fp" x="40" y="93" font-size="16.5" fill="#32102e">patlağı</text>
       <rect x="8" y="106" width="64" height="20" rx="10" fill="#32102e"/><text x="40" y="120.5" font-size="12.5" font-weight="700" fill="var(--cream)" text-anchor="middle">Glutensiz</text></g></svg><span class="cor"></span></span><b><i>Rice cakes</i></b></button>
     </div>
 
     <div class="row">
      <button class="pack" type="button" data-p="honey" aria-pressed="false"><span><svg style="--w:98" viewBox="0 0 98 128" aria-hidden="true"><g id="honey">
-      <path fill="#f6c45c" d="M19 20h60v12H19z"/><path fill="#eea01b" d="M19 30h60c12 5 17 14 17 25v56c0 10-6 17-15 17H17c-9 0-15-7-15-17V55c0-11 5-20 17-25z"/><path fill="#c9760b" d="M79 30c12 5 17 14 17 25v56c0 10-6 17-15 17H69c9 0 14-7 14-17V55c0-11-3-20-10-25z"/><path fill="#fff" fill-opacity=".5" d="M8 58c0-9 3-14 8-17-3 7-3 12-3 20v38c0 6-5 5-5 0z"/>
-      <rect x="13" width="72" height="22" rx="4" fill="#32102e"/><path stroke="#fff" stroke-opacity=".25" stroke-width="3" d="M22 3v16M32 3v16M42 3v16M52 3v16M62 3v16M72 3v16"/>
-      <path fill="#fff" d="M47 46l30 17v35l-30 17-30-17V63z"/><path fill="none" stroke="#eea01b" stroke-width="2.5" d="M47 52l25 14v29l-25 14-25-14V66z"/><text class="fp" x="47" y="90" font-size="27" fill="#32102e">Bal</text></g></svg><span class="cor"></span></span><b><i>Honey</i></b></button>
+      <path fill="#f6c45c" d="M19 20h60v12H19z"/><path fill="#eea01b" d="M19 30h60c12 5 17 14 17 25v56c0 10-6 17-15 17H17c-9 0-15-7-15-17V55c0-11 5-20 17-25z"/><path fill="#c9760b" d="M79 30c12 5 17 14 17 25v56c0 10-6 17-15 17H69c9 0 14-7 14-17V55c0-11-3-20-10-25z"/><path fill="var(--cream)" fill-opacity=".5" d="M8 58c0-9 3-14 8-17-3 7-3 12-3 20v38c0 6-5 5-5 0z"/>
+      <rect x="13" width="72" height="22" rx="4" fill="#32102e"/><path stroke="var(--cream)" stroke-opacity=".25" stroke-width="3" d="M22 3v16M32 3v16M42 3v16M52 3v16M62 3v16M72 3v16"/>
+      <path fill="var(--cream)" d="M47 46l30 17v35l-30 17-30-17V63z"/><path fill="none" stroke="#eea01b" stroke-width="2.5" d="M47 52l25 14v29l-25 14-25-14V66z"/><text class="fp" x="47" y="90" font-size="27" fill="#32102e">Bal</text></g></svg><span class="cor"></span></span><b><i>Honey</i></b></button>
 
      <button class="pack" type="button" data-p="paste" aria-pressed="false"><span><svg style="--w:106" viewBox="0 0 106 124" aria-hidden="true"><g id="paste">
-      <path fill="#cf3219" d="M2 10h102v102c0 7-23 12-51 12S2 119 2 112z"/><path fill="#9c2210" d="M84 10h20v102c0 4-8 7-20 9z"/><path fill="#fff" fill-opacity=".25" d="M2 10h7v106c-5-1-7-3-7-4z"/>
-      <circle cx="51" cy="50" r="31" fill="#ffe0c4"/><path fill="#ee4f31" d="M51 34c13-5 25 3 25 16S65 74 51 74 26 63 26 50s12-21 25-16z"/><path fill="#fff" fill-opacity=".45" d="M33 47c1-5 4-8 8-8-3 3-4 6-5 9-1 3-4 3-3-1z"/><path fill="#1f6b4c" d="M51 38c-5 5-10 4-14 1 5-1 8-3 9-5-3-2-4-4-4-6 5 0 7 2 8 4 0-4 0-7 3-10l3 2c-3 3-3 5-3 8 2-2 5-4 9-3-1 3-3 5-5 6 2 2 5 3 9 3-5 4-10 4-15 0z"/>
-      <path fill="#fff" d="M2 82c18 7 84 7 102 0v24c-18 8-84 8-102 0z"/><path fill="#e4d3da" d="M84 86c8-1 15-2 20-4v24c-5 2-12 4-20 5z"/><text class="fp" x="50" y="105" font-size="21" fill="#cf3219">Salça</text>
+      <path fill="#cf3219" d="M2 10h102v102c0 7-23 12-51 12S2 119 2 112z"/><path fill="#9c2210" d="M84 10h20v102c0 4-8 7-20 9z"/><path fill="var(--cream)" fill-opacity=".25" d="M2 10h7v106c-5-1-7-3-7-4z"/>
+      <circle cx="51" cy="50" r="31" fill="#ffe0c4"/><path fill="#ee4f31" d="M51 34c13-5 25 3 25 16S65 74 51 74 26 63 26 50s12-21 25-16z"/><path fill="var(--cream)" fill-opacity=".45" d="M33 47c1-5 4-8 8-8-3 3-4 6-5 9-1 3-4 3-3-1z"/><path fill="#1f6b4c" d="M51 38c-5 5-10 4-14 1 5-1 8-3 9-5-3-2-4-4-4-6 5 0 7 2 8 4 0-4 0-7 3-10l3 2c-3 3-3 5-3 8 2-2 5-4 9-3-1 3-3 5-5 6 2 2 5 3 9 3-5 4-10 4-15 0z"/>
+      <path fill="var(--cream)" d="M2 82c18 7 84 7 102 0v24c-18 8-84 8-102 0z"/><path fill="#e4d3da" d="M84 86c8-1 15-2 20-4v24c-5 2-12 4-20 5z"/><text class="fp" x="50" y="105" font-size="21" fill="#cf3219">Salça</text>
       <ellipse cx="53" cy="10" rx="51" ry="9" fill="#e3e8ea"/><ellipse cx="53" cy="10" rx="44" ry="6" fill="#b4bfc4"/><path fill="none" stroke="#e3e8ea" stroke-width="5" d="M4 112c2 5 22 9 49 9s47-4 49-9"/></g></svg><span class="cor"></span></span><b><i>Tomato paste</i></b></button>
 
      <button class="pack" type="button" data-p="jam" aria-pressed="false"><span><svg style="--w:98" viewBox="0 0 98 120" aria-hidden="true">
-      <defs><pattern id="gin" width="10" height="10" patternUnits="userSpaceOnUse"><path fill="#fff" d="M0 0h10v10H0z"/><path fill="#cf3219" fill-opacity=".55" d="M0 0h5v10H0z"/><path fill="#cf3219" fill-opacity=".55" d="M0 0h10v5H0z"/></pattern></defs>
-      <g id="jam"><path fill="#8c1233" d="M14 34h70c9 6 12 14 12 23v47c0 10-6 16-15 16H17c-9 0-15-6-15-16V57c0-9 3-17 12-23z"/><path fill="#5f0a22" d="M84 34c9 6 12 14 12 23v47c0 10-6 16-15 16H70c9 0 14-6 14-16V57c0-9-2-17-8-23z"/><path fill="#fff" fill-opacity=".35" d="M7 60c0-8 2-12 6-15-1 5-1 10-1 16v32c0 6-5 5-5 0z"/>
+      <defs><pattern id="gin" width="10" height="10" patternUnits="userSpaceOnUse"><path fill="var(--cream)" d="M0 0h10v10H0z"/><path fill="#cf3219" fill-opacity=".55" d="M0 0h5v10H0z"/><path fill="#cf3219" fill-opacity=".55" d="M0 0h10v5H0z"/></pattern></defs>
+      <g id="jam"><path fill="#8c1233" d="M14 34h70c9 6 12 14 12 23v47c0 10-6 16-15 16H17c-9 0-15-6-15-16V57c0-9 3-17 12-23z"/><path fill="#5f0a22" d="M84 34c9 6 12 14 12 23v47c0 10-6 16-15 16H70c9 0 14-6 14-16V57c0-9-2-17-8-23z"/><path fill="var(--cream)" fill-opacity=".35" d="M7 60c0-8 2-12 6-15-1 5-1 10-1 16v32c0 6-5 5-5 0z"/>
       <path fill="url(#gin)" d="M13 24C12 9 27 2 49 2s37 7 36 22l9 14c-8-4-13 3-21 0s-15 3-24 0-16 3-24 0-13 4-21 0z"/><path fill="#32102e" fill-opacity=".16" d="M70 5c10 4 16 10 15 19l9 14c-7-3-11 2-17 1 1-12-1-24-7-34z"/><path fill="#32102e" d="M13 22h72v5H13z"/>
-      <rect x="15" y="54" width="66" height="54" rx="6" fill="#fff"/><path fill="none" stroke="#1f6b4c" stroke-width="2.5" d="M39 76c2-9 7-13 14-15M57 78c1-8-1-13-4-17"/><circle cx="38" cy="80" r="7.5" fill="#cf1f3f"/><circle cx="57" cy="82" r="7.5" fill="#a81434"/><text class="fp" x="48" y="104" font-size="14" fill="#32102e">Vişne</text></g></svg><span class="cor"></span></span><b><i>Cherry jam</i></b></button>
+      <rect x="15" y="54" width="66" height="54" rx="6" fill="var(--cream)"/><path fill="none" stroke="#1f6b4c" stroke-width="2.5" d="M39 76c2-9 7-13 14-15M57 78c1-8-1-13-4-17"/><circle cx="38" cy="80" r="7.5" fill="#cf1f3f"/><circle cx="57" cy="82" r="7.5" fill="#a81434"/><text class="fp" x="48" y="104" font-size="14" fill="#32102e">Vişne</text></g></svg><span class="cor"></span></span><b><i>Cherry jam</i></b></button>
 
      <button class="pack" type="button" data-p="tea" aria-pressed="false"><span><svg style="--w:106" viewBox="0 0 106 160" aria-hidden="true"><g id="tea">
-      <path fill="#7f9df0" d="M0 26 18 14h88L88 26z"/><path fill="#1f3f9c" d="M88 26l18-12v134l-18 12z"/><path fill="#2f58cc" d="M0 26h88v134H0z"/><path fill="#fff" fill-opacity=".3" d="M0 26h5v134H0z"/>
+      <path fill="#7f9df0" d="M0 26 18 14h88L88 26z"/><path fill="#1f3f9c" d="M88 26l18-12v134l-18 12z"/><path fill="#2f58cc" d="M0 26h88v134H0z"/><path fill="var(--cream)" fill-opacity=".3" d="M0 26h5v134H0z"/>
       <path fill="#d7a22a" d="M30 10v9c0 3 10 6 23 6s23-3 23-6v-9z"/><ellipse cx="53" cy="10" rx="23" ry="7" fill="#f7cb5c"/>
       <text class="fa" x="44" y="62" font-size="29" fill="var(--cream)">Çay</text>
-      <circle cx="44" cy="110" r="36" fill="#f3f7ff"/><ellipse cx="44" cy="136" rx="22" ry="4.5" fill="#cf3219"/>
-      <path fill="#fff" stroke="#32102e" stroke-width="2" d="M31 82c0 12 6 15 6 24s-5 12-5 28h24c0-16-5-19-5-28s6-12 6-24z"/><path fill="#b1331a" d="M33 91c2 6 6 9 6 15s-5 13-5 26h20c0-13-5-19-5-26s4-9 6-15z"/><path fill="#fff" fill-opacity=".5" d="M37 95c2 5 4 7 4 11s-3 9-4 17c-1-11 1-13 1-17s-2-6-1-11z"/></g></svg><span class="cor"></span></span><b><i>Tea</i></b></button>
+      <circle cx="44" cy="110" r="36" fill="var(--cream)"/><ellipse cx="44" cy="136" rx="22" ry="4.5" fill="#cf3219"/>
+      <path fill="var(--cream)" stroke="#32102e" stroke-width="2" d="M31 82c0 12 6 15 6 24s-5 12-5 28h24c0-16-5-19-5-28s6-12 6-24z"/><path fill="#b1331a" d="M33 91c2 6 6 9 6 15s-5 13-5 26h20c0-13-5-19-5-26s4-9 6-15z"/><path fill="var(--cream)" fill-opacity=".5" d="M37 95c2 5 4 7 4 11s-3 9-4 17c-1-11 1-13 1-17s-2-6-1-11z"/></g></svg><span class="cor"></span></span><b><i>Tea</i></b></button>
     </div>
    </div>
 
